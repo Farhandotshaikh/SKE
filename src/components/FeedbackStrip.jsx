@@ -20,7 +20,7 @@ export default function FeedbackStrip() {
           {roles.map((r) => (
             <Link
               key={r}
-              to={`/feedback/${r.toLowerCase()}`}
+              to={`/feedback#forms`}
               className="inline-flex h-11 items-center gap-2.5 border border-white/40 px-[22px] text-[11px] font-bold uppercase tracking-[0.14em] text-white transition-colors hover:border-accent hover:bg-accent hover:text-ink"
             >
               {r} <ArrowUpRight size={13} strokeWidth={2} />

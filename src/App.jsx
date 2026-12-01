@@ -3,11 +3,6 @@ import { useEffect } from 'react'
 
 import SiteLayout from "./layouts/SiteLayout";
 import InstitutionLayout from "./layouts/InstitutionLayout";
-
-// import TopBar from './components/TopBar'
-// import Navbar from './components/Navbar'
-// import Footer from './components/Footer'
-// import ScrollTop from './components/ScrollTop'
 import InstitutionPage from './pages/institution/InstitutionPage'
 import Home from './pages/Home'
 import Programmes from './pages/Programmes'
@@ -20,6 +15,8 @@ import Alumni from './pages/Alumni'
 import NewsEvents from './pages/NewsEvents'
 import School from './pages/School'
 import GoverningCouncil from './pages/GoverningCouncil'
+import Gallery from './pages/Gallery'
+import Feedback from './pages/Feedback'
 
 function ScrollToTopOnRoute() {
   const { pathname } = useLocation()
@@ -44,6 +41,8 @@ export default function App() {
             <Route path="/news-events" element={<NewsEvents />} />
             <Route path="/institutions/:slug" element={<School />} />
             <Route path="/about/governing-council" element={<GoverningCouncil />} />
+            <Route path="/gallery" element={<Gallery />} />
+            <Route path="/feedback" element={<Feedback />} />
           </Route>
 
           {/* Group 2: institute sub-sites (InstitutionNavbar, per-college logo and name) */}
