@@ -9,6 +9,9 @@ import Admissions from "./Admissions";
 import IQAC from "./IQAC";
 import Facilities from "./Facilities";
 import StudentInformation from "./StudentInformation";
+import AcademicResources from "./AcademicResources";
+import Academics from "./Academics";
+import Guidance from "./Guidance";
 
 // Add each template here as its design arrives, e.g. { about: About, academics: Academics }
-export const TEMPLATES = { about: About, "organisational-structure": OrgStructure,   department: Department,   "student-corner": StudentCorner, placements: Placements, admissions: Admissions, iqac: IQAC, facilities: Facilities, "student-information": StudentInformation, };
+export const TEMPLATES = { about: About, "organisational-structure": OrgStructure,   department: Department,   "student-corner": StudentCorner, placements: Placements, admissions: Admissions, iqac: IQAC, facilities: Facilities, "student-information": StudentInformation, "academic-resources": AcademicResources, academics: Academics,   "student-guidance": Guidance, };

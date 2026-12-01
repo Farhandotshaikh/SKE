@@ -32,8 +32,10 @@ export const ALL_PAGES = [
   "placements",
   "student-corner",
   "student-information",
+  "student-guidance",
   "department",
   "exam-prep",
+  "academic-resources"
 ];
 
 // Titles for the "coming soon" screen and for page headings
@@ -48,6 +50,8 @@ export const PAGE_TITLES = {
   placements: "Placements",
   "student-corner": "Student Corner",
   "student-information": "Student Information",
+  "student-guidance": "Student Guidance",
   department: "Departments",
   "exam-prep": "Exam Preparation",
+  "academic-resources": "Academic Resources",
 };

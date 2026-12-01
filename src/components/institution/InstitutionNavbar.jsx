@@ -18,6 +18,7 @@ const NAV = [
     children: [
       { page: "department", label: "Departments" },
       { page: "exam-prep", label: "Exam Preparation" },
+      { page: "academic-resources", label: "Academic Resources" },
     ],
   },
   {
@@ -25,6 +26,7 @@ const NAV = [
     page: "student-corner",
     children: [
       { page: "student-information", label: "Student Information" },
+      { page: "student-guidance", label: "Student Guidance" },
     ],
   },
   { page: "facilities", label: "Facilities" },

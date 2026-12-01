@@ -8,8 +8,8 @@ export default {
     // Enabled pages (Main is always available)
     pages: [
         "about", "academics", "student-corner", "facilities",
-        "placements", "admissions", "iqac", "student-information", "organisational-structure",
-        "department"
+        "placements", "admissions", "iqac", "student-information", "organisational-structure", "academic-resources",
+        "department", "student-guidance"
     ],
 
     main: {
@@ -252,7 +252,7 @@ export default {
     studentCorner: {
         explore: [
             { icon: "download", title: "Student Information", text: "RTI, forms, circulars, reports, prospectus and results.", page: "student-information" },
-            { icon: "compass", title: "Student Guidance & Mentoring", text: "Mentoring, counselling and career guidance.", page: "" },   // add a page key once that page exists
+            { icon: "compass", title: "Student Guidance & Mentoring", text: "Mentoring, counselling and career guidance.", page: "student-guidance" },   // add a page key once that page exists
         ],
 
         events: [
@@ -323,7 +323,7 @@ export default {
         // Eligibility table
         eligibilityNote: "Placeholder criteria, to be confirmed by the college.",
         eligibility: [
-            { programme: "B.Sc.", qualification: "Pre-university (Science)", criteria: "To be confirmed", intake: "00" },
+            { programme: "B.Sc.", qualification: "Pre-university", criteria: "To be confirmed", intake: "00" },
             { programme: "Certificate Courses", qualification: "To be confirmed", criteria: "To be confirmed", intake: "00" },
         ],
 
@@ -414,4 +414,182 @@ export default {
         },
     },
     studentInformationHero: { image: "", line1: "Student", line2: "Information", text: "One line about student resources." },
+    // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements, admissions, iqac, facilities, studentInformation and guidance
+    academicResources: {
+        // Syllabus: chips filter by semester, and "All" is added automatically
+        syllabusNote: "Select your programme and semester to download.",
+        semesters: ["Semester 1", "Semester 2", "Semester 3", "Semester 4", "Semester 5", "Semester 6"],
+        syllabus: [
+            { title: "Syllabus — Subject name", type: "PDF", semester: "Semester 1", file: "" },
+            { title: "Syllabus — Subject name", type: "PDF", semester: "Semester 2", file: "" },
+            { title: "Syllabus — Subject name", type: "PDF", semester: "Semester 3", file: "" },
+            // ...more; each semester must match one in semesters
+        ],
+
+        // Time Tables: column headings and rows are both data, so a college can have more slots
+        timetable: {
+            columns: ["Slot 1", "Slot 2", "Slot 3"],
+            rows: [
+                { day: "Monday", slots: ["Subject", "Subject", "Subject"] },
+                { day: "Tuesday", slots: ["Subject", "Subject", "Subject"] },
+                { day: "Wednesday", slots: ["Subject", "Subject", "Subject"] },
+                { day: "Thursday", slots: ["Subject", "Subject", "Subject"] },
+                { day: "Friday", slots: ["Subject", "Subject", "Subject"] },
+            ],
+        },
+
+        // Academic Calendar: the small grey label on each card is the category
+        calendarFile: "",                              // PDF path; an empty value hides "Download calendar"
+        calendar: [
+            { day: "01", month: "Jun", title: "Term begins", category: "Academic" },
+            { day: "15", month: "Sep", title: "Internal assessments", category: "Exams" },
+            { day: "20", month: "Oct", title: "Semester break", category: "Holiday" },
+            { day: "05", month: "Nov", title: "Semester examinations", category: "Exams" },
+        ],
+
+        // Model Question Papers
+        questionPapers: [
+            { title: "MQP — Subject name", type: "PDF", file: "" },
+            { title: "MQP — Subject name", type: "PDF", file: "" },
+            { title: "MQP — Subject name", type: "PDF", file: "" },
+        ],
+    },
+    academicResourcesHero: { image: "", line1: "Academic", line2: "Resources", text: "One line about academic resources." },
+    academicsHero: { image: "", line1: "Academics", line2: "at RPD", text: "Programmes offered, course combinations and certificate courses." },
+    academics: {
+        programmes: [
+            {
+                icon: "flask",
+                category: "Degree",
+                title: "Bachelor of Arts (B.A.)",
+                text: "Science degree with laboratory-based learning.",
+                image: "",
+                description: "Humanities and social sciences, with language options. Placeholder — a fuller description of the programme, its structure and outcomes.",
+                details: [
+                    { label: "Duration", value: "To be confirmed" },
+                    { label: "Eligibility", value: "Pre-university" },
+                    { label: "Affiliation", value: "Rani Channamma University, Belagavi" },
+                    { label: "Medium of instruction", value: "To be confirmed" },
+                ],
+                syllabusFile: "s",
+            },
+            {
+                icon: "compass",
+                category: "Degree",
+                title: "Programme name",
+                text: "Placeholder: programme to be confirmed.",
+                image: "",
+                description: "Placeholder: a fuller description of the programme, its structure and outcomes.",
+                details: [
+                    { label: "Duration", value: "To be confirmed" },
+                    { label: "Eligibility", value: "To be confirmed" },
+                    { label: "Affiliation", value: "Rani Channamma University, Belagavi" },
+                    { label: "Medium of instruction", value: "To be confirmed" },
+                ],
+                syllabusFile: "s",
+            },
+            {
+                icon: "award",
+                category: "Certificate",
+                title: "Certificate Courses",
+                text: "Short courses alongside degree studies.",
+                image: "",
+                description: "Short courses alongside degree studies. Placeholder: a fuller description of the courses.",
+                details: [
+                    { label: "Duration", value: "To be confirmed" },
+                    { label: "Eligibility", value: "To be confirmed" },
+                    { label: "Affiliation", value: "To be confirmed" },
+                    { label: "Medium of instruction", value: "To be confirmed" },
+                ],
+                syllabusFile: "s",
+            },
+        ],
+
+        combinationsNote: "Subject combinations below are samples, to be replaced by the college.",
+        combinations: [
+            {
+                name: "Combination 1",
+                programme: "Degree",
+                subjects: ["Subject", "Subject", "Subject"],
+                duration: "0 years",
+                description: "Placeholder: what this combination focuses on and who it suits.",
+                details: [
+                    { label: "Duration", value: "To be confirmed" },
+                    { label: "Eligibility", value: "Pre-university" },
+                    { label: "Further study & careers", value: "To be confirmed" },
+                ],
+                syllabusFile: "s",
+            },
+            {
+                name: "Combination 2",
+                programme: "Degree",
+                subjects: ["Subject", "Subject", "Subject"],
+                duration: "0 years",
+                description: "Placeholder: what this combination focuses on and who it suits.",
+                details: [
+                    { label: "Duration", value: "To be confirmed" },
+                    { label: "Eligibility", value: "Pre-university" },
+                    { label: "Further study & careers", value: "To be confirmed" },
+                ],
+                syllabusFile: "s",
+            },
+            {
+                name: "Combination 3",
+                programme: "Degree",
+                subjects: ["Subject", "Subject", "Subject"],
+                duration: "0 years",
+                description: "Placeholder: what this combination focuses on and who it suits.",
+                details: [
+                    { label: "Duration", value: "To be confirmed" },
+                    { label: "Eligibility", value: "Pre-university" },
+                    { label: "Further study & careers", value: "To be confirmed" },
+                ],
+                syllabusFile: "s",
+            },
+            {
+                name: "Combination 4",
+                programme: "Degree",
+                subjects: ["Subject", "Subject", "Subject"],
+                duration: "0 years",
+                description: "Placeholder: what this combination focuses on and who it suits.",
+                details: [
+                    { label: "Duration", value: "To be confirmed" },
+                    { label: "Eligibility", value: "Pre-university" },
+                    { label: "Further study & careers", value: "To be confirmed" },
+                ],
+                syllabusFile: "s",
+            },
+        ],
+
+        certificates: [
+            { icon: "award", title: "Course name", text: "Placeholder: duration and eligibility." },
+            { icon: "award", title: "Course name", text: "Placeholder: duration and eligibility." },
+            { icon: "award", title: "Course name", text: "Placeholder: duration and eligibility." },
+        ],
+
+        explore: [
+            { icon: "users", title: "Departments", text: "Faculty, facilities, activities and achievements.", page: "department" },
+            { icon: "book", title: "Academic Resources", text: "Syllabus, time tables, calendar and MQPs.", page: "academic-resources" },
+        ],
+    },
+
+    guidanceHero: { image: "", line1: "Guidance", line2: "& Mentoring", text: "Support for every stage of college life, from academics to careers." },
+    // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements, admissions, iqac, facilities and studentInformation
+    guidance: {
+        // How We Support You: 5 cards, 3 across (the last row has 2, as in the design)
+        support: [
+            { icon: "book", title: "Academic Mentoring", text: "Placeholder: how mentors support students." },
+            { icon: "users", title: "Counselling", text: "Placeholder: how counselling works." },
+            { icon: "briefcase", title: "Career Guidance", text: "Placeholder: career sessions and support." },
+            { icon: "target", title: "Entrance Examination Guidance", text: "Placeholder: preparation for entrance exams." },
+            { icon: "award", title: "Student Welfare", text: "Placeholder: welfare initiatives." },
+        ],
+
+        // Getting Support: the 01, 02, 03 numbers are generated from the order
+        process: [
+            { title: "Reach out", text: "Speak to your mentor or the guidance cell." },
+            { title: "Meet", text: "Book a time that suits you." },
+            { title: "Follow up", text: "Your mentor checks in on your progress." },
+        ],
+    },
 };
