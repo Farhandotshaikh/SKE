@@ -2,7 +2,7 @@ import { img } from '../site'
 export default {
     slug: "rpd-puc",
     name: "RPD PUC",
-    logo: "/images/logos/rpd-puc.png",
+    logo: "/images/rpd-logo.webp",
     contact: { phone: "+91 00000 00000", email: "info@yourdomain.org" },
 
     // Enabled pages (Main is always available)

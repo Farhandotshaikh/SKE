@@ -4,7 +4,7 @@ import { img } from '../site'
 export default {
   slug: "gss-college",
   name: "GSS College",
-  logo: "/images/logos/gss-college.png",
+  logo: "/images/gss-logo.webp",
   contact: { phone: "+91 00000 00000", email: "info@yourdomain.org" },
 
   // Enabled pages (Main is always available)
@@ -65,24 +65,24 @@ export default {
       text: "One line about the college goes here.",
     },
     intro: [
-      "First paragraph about the college.",
-      "Second paragraph about the college.",
+      "Govindram Seksaria Science (familiar as GSS) College is known for quality education and the all-round development of students. The College regards itself as an academic community where scholars, both students and teachers, have the freedom and responsibility to communicate, imbibe and enlarge mankind’s store of knowledge. It stands for academic excellence and endeavors to create an environment, which generates love for learning, habits of critical thought and effective communication.",
+      "The college thereby aims to equip its students with an intellectual, social and ethical outlook that will make them productive members of society. Our effort in this direction has been appreciated by the National Assessment and Accreditation Council (NAAC), which awarded ‘GRADE A’ to our institution March 2016 after re-accreditation in the 3rd Cycle.",
     ],
     introImage: "",                    // empty falls back to the gazebo image
     milestones: [
       { year: "1966", title: "GSS Science College", text: "Bifurcated from RPD College." },
-      { year: "1966", title: "GSS Science College", text: "Bifurcated from RPD College." },
-      { year: "1966", title: "GSS Science College", text: "Bifurcated from RPD College." },
-      { year: "1966", title: "GSS Science College", text: "Bifurcated from RPD College." },
-      { year: "1966", title: "GSS Science College", text: "Bifurcated from RPD College." },
+      { year: "1984", title: "Geology Gold Medals", text: "First of 18 university gold medals in Geology" },
+      { year: "2016", title: "NAAC Grade A", text: "Re-accredited with Grade A in the 3rd cycle." },
+      { year: "2020–22", title: "Postgraduate Expansion", text: "M.Sc. programmes launched in Zoology, Microbiology and other departments" },
+      { year: "2024–25", title: "Autonomous Status", text: "Began operating with an autonomous curriculum." },
       // ...more
     ],
-    vision: "Placeholder: the college's vision statement.",
-    mission: "Placeholder: the college's mission statement.",
+    vision: "To be a centre for excellence in science education to build strong future generations for a vibrant and self–reliant nation",
+    mission: "To commit ourselves to achieve our vision through relentless pursuit of knowledge, ensuring creativity and critical thinking, fostering human values and patriotic fervour",
     message: {
-      quote: "Placeholder: a short statement from the Principal.",
-      text: "Placeholder: the Principal's message.",
-      name: "Principal Name",
+      quote: "Our campus is a temple of learning",
+      text: "GSS College has continued to evolve with every passing year. The ever motivating environment at GSS for acquiring knowledge, promoting creativity and the strive for excellence gives the Seksarians ample scope to hone their skills and polish their talents to meet any future challenges.",
+      name: "Prof. Abhay K. Samant",
       role: "Principal, GSS College",
       photo: "",
     },
@@ -95,23 +95,24 @@ export default {
       text: "One line about the college goes here.",
     },
     message: {
-      quote: "Placeholder: a short statement from the Principal.",
-      text: "Placeholder: the Principal's message.",
-      name: "Principal Name",
+      quote: "Our campus is a temple of learning",
+      text: "GSS College has continued to evolve with every passing year. The ever motivating environment at GSS for acquiring knowledge, promoting creativity and the strive for excellence gives the Seksarians ample scope to hone their skills and polish their talents to meet any future challenges.",
+      name: "Prof. Abhay K. Samant",
       role: "Principal, GSS College",
       photo: "",
     },
     management: [
-      { name: "Member Name", role: "Chairperson", photo: "" },
-      { name: "Member Name", role: "Secretary", photo: "" },
-      { name: "Member Name", role: "Member", photo: "" },
-      { name: "Member Name", role: "Member", photo: "" },
+      { name: "Shri S. Y. Prabhu", role: "Chairperson", photo: "" },
+      { name: "Mrs M. M. Shanbhag", role: "Secretary", photo: "" },
+      { name: "Shri A. V. Shanbhag", role: "Member", photo: "" },
+      { name: "Shri Sameer Tendolkar", role: "Member", photo: "" },
+      { name: "Shri Sandeep Tendolkar", role: "Member", photo: "" },
     ],
     academicLeadership: [
-      { name: "Name", role: "Vice Principal", photo: "" },
-      { name: "Name", role: "Dean, Academics", photo: "" },
-      { name: "Name", role: "HOD", photo: "" },
-      { name: "Name", role: "HOD", photo: "" },
+      { name: "Prof B. M. Topinkatti", role: "Vice Principal", photo: "" },
+      { name: "Prof M. S. Nagasurosh", role: "Dean, Academics", photo: "" },
+      { name: "Shri Yogesh Joshi", role: "HOD", photo: "" },
+      { name: "Dr J. Manjunna", role: "HOD", photo: "" },
     ],
     policies: [
       { title: "Code of conduct", type: "PDF", file: "s" },   // empty file hides the Download link
