@@ -8,37 +8,105 @@ import { img } from '../data/site'
 import PageHero from '../components/PageHero'
 
 const officeBearers = [
-    { name: 'President Name', role: 'President', photo: null },
-    { name: 'Vice President Name', role: 'Vice President', photo: null },
-    { name: 'Secretary Name', role: 'Secretary', photo: null },
-    { name: 'Treasurer Name', role: 'Treasurer', photo: null },
-]
+    {
+        name: "Shri Kiran Thakur",
+        role: "Chairman",
+        photo: "/images/governing-council/Kiran Thakur.webp"
+    },
+    {
+        name: "Shri Madhukar Samant",
+        role: "Hon. Secretary",
+        photo: "/images/governing-council/Madhukar Samant.webp"
+    },
+    {
+        name: "Smt. L. A. Kittur",
+        role: "Hon. Secretary",
+        photo: "/images/governing-council/L. A. Kittur.webp"
+    },
+    {
+        name: "Shri S. Y. Prabhu",
+        role: "Vice-Chairman",
+        photo: "/images/governing-council/S. Y. Prabhiu.webp"
+    },
+    {
+        name: "Shri Shreenath V. Deshpande",
+        role: "Treasurer",
+        photo: "/images/governing-council/Shreenath Deshpande.webp"
+    },
+    {
+        name: "Shri Ashok V. Shanbhag",
+        role: "Vice-Chairman",
+        photo: "/images/governing-council/Ashok Shanbag.webp"
+    },
+    {
+        name: "Shri D. B. Kalghatgi",
+        role: "IT Secretary",
+        photo: "/images/governing-council/D.B Kalghatgi.webp"
+    },
+];
 
 const council = [
-    { name: "Member Name", role: "Council Member", photo: "" },
-    { name: "Member Name", role: "Council Member", photo: "" },
-    { name: "Member Name", role: "Council Member", photo: "" },
-    { name: "Member Name", role: "Council Member", photo: "" },
-    { name: "Member Name", role: "Council Member", photo: "" },
-    { name: "Member Name", role: "Council Member", photo: "" },
-    { name: "Member Name", role: "Council Member", photo: "" },
-    { name: "Member Name", role: "Council Member", photo: "" },
-]
+    {
+        name: "Shri Ajay Ajgaonkar",
+        role: "Council Member",
+        photo: "/images/governing-council/Ajay Ajgaonkar.webp"
+    },
+    {
+        name: "Shri Sandeep Tendolkar",
+        role: "Council Member",
+        photo: "/images/governing-council/Sandeep Tendolkar.webp"
+    },
+    {
+        name: "Dr. Smt. Madhuri M. Shanbhag",
+        role: "Council Member",
+        photo: "/images/governing-council/Madhuri Shanbag.webp"
+    },
+    {
+        name: "Shri Anand Saraf",
+        role: "Council Member",
+        photo: "/images/governing-council/Anand Saraf.webp"
+    },
+    {
+        name: "Shri Nityanand Karmali",
+        role: "Council Member",
+        photo: "/images/governing-council/Nityanand Karmali.webp"
+    },
+    {
+        name: "Shri P. M. Shivalkar",
+        role: "Council Member",
+        photo: "/images/governing-council/P. M. Shivalkar.webp"
+    },
+    {
+        name: "Mrs. B. K. Nadkarni",
+        role: "Council Member",
+        photo: "/images/governing-council/B. K. Nadkari.webp"
+    },
+    {
+        name: "Dr. (Smt.) D. H. Ajgaonkar",
+        role: "Council Member",
+        photo: "/images/governing-council/D. H. Ajgaonkar.webp"
+    },
+    {
+        name: "Shri Bharat G. Shanbhag",
+        role: "Council Member",
+        photo: "/images/governing-council/Bharat Shanbag.webp"
+    },
+];
 
 function Crumbs({ name }) {
-  return (
-    <div className="border-b border-line bg-white">
-      <div className="wrap flex h-[45px] items-center gap-2 overflow-hidden text-[10px] font-bold uppercase tracking-[0.14em]">
-        <Link to="/" className="flex shrink-0 items-center gap-2 text-muted transition-colors hover:text-primary">
-          <Home size={13} strokeWidth={1.6} /> Home
-        </Link>
-        <ChevronRight size={12} className="shrink-0 text-muted" />
-        <Link to="/about" className="shrink-0 text-muted transition-colors hover:text-primary">About SKE</Link>
-        <ChevronRight size={12} className="shrink-0 text-muted" />
-        <span className="truncate text-primary">{name}</span>
-      </div>
-    </div>
-  )
+    return (
+        <div className="border-b border-line bg-white">
+            <div className="wrap flex h-[45px] items-center gap-2 overflow-hidden text-[10px] font-bold uppercase tracking-[0.14em]">
+                <Link to="/" className="flex shrink-0 items-center gap-2 text-muted transition-colors hover:text-primary">
+                    <Home size={13} strokeWidth={1.6} /> Home
+                </Link>
+                <ChevronRight size={12} className="shrink-0 text-muted" />
+                <Link to="/about" className="shrink-0 text-muted transition-colors hover:text-primary">About SKE</Link>
+                <ChevronRight size={12} className="shrink-0 text-muted" />
+                <span className="truncate text-primary">{name}</span>
+            </div>
+        </div>
+    )
 }
 
 function Office() {

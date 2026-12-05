@@ -18,6 +18,24 @@ export const img = {
   auditorium: '/images/auditorium.jpg',
   avatars: ['/images/avatar-1.jpg', '/images/avatar-2.jpg', '/images/avatar-3.jpg'],
   alumni: ['/images/alumni-1.jpg', '/images/alumni-2.jpg', '/images/alumni-3.jpg'],
+  governing: [
+    "/images/governing-council/Ajay Ajgaonkar.webp",
+    "/images/governing-council/Anand Saraf.webp",
+    "/images/governing-council/Ashok Shanbag.webp",
+    "/images/governing-council/B. K. Nadkari.webp",
+    "/images/governing-council/Bharat Shanbag.webp",
+    "/images/governing-council/D. H. Ajgaonkar.webp",
+    "/images/governing-council/D.B Kalghatgi.webp",
+    "/images/governing-council/Kiran Thakur.webp",
+    "/images/governing-council/L. A. Kittur.webp",
+    "/images/governing-council/Madhukar Samant.webp",
+    "/images/governing-council/Madhuri Shanbag.webp",
+    "/images/governing-council/Nityanand Karmali.webp",
+    "/images/governing-council/P. M. Shivalikar.webp",
+    "/images/governing-council/S. Y. Prabhiu.webp",
+    "/images/governing-council/Sandeep Tendolkar.webp",
+    "/images/governing-council/Shreenath Deshpande.webp",
+  ],
 }
 
 export const contact = {
@@ -125,13 +143,13 @@ export const institutions = {
 }
 
 export const homeProgrammes = [
-  { id: 'bsc', cat: 'degree', tag: 'Degree', title: 'Bachelor of Science', sub: 'B.Sc.', inst: 'GSS Degree College' },
-  { id: 'ba', cat: 'degree', tag: 'Degree', title: 'Bachelor of Arts', sub: 'B.A.', inst: 'RPD Degree College' },
-  { id: 'bcom', cat: 'degree', tag: 'Degree', title: 'Bachelor of Commerce', sub: 'B.Com.', inst: 'RPD Degree College' },
-  { id: 'bca', cat: 'degree', tag: 'Degree', title: 'Bachelor of Computer Applications', sub: 'BCA', inst: 'RPD Degree · BCA College, Chandgad' },
-  { id: 'pucsci', cat: 'pu', tag: 'Pre-University', title: 'PUC Science', sub: 'Science stream', inst: 'GSS PU College' },
-  { id: 'pucac', cat: 'pu', tag: 'Pre-University', title: 'PUC Arts & Commerce', sub: 'Arts and Commerce streams', inst: 'RPD PU College' },
-  { id: 'cert', cat: 'certificate', tag: 'Certificate', title: 'Certificate Courses', sub: 'Offered alongside degree studies', inst: 'GSS & RPD Degree' },
+  { id: 'bsc', cat: 'degree', tag: 'Degree', title: 'Bachelor of Science', sub: 'B.Sc.', inst: 'GSS Degree College', link: '/institute/gss-college' },
+  { id: 'ba', cat: 'degree', tag: 'Degree', title: 'Bachelor of Arts', sub: 'B.A.', inst: 'RPD Degree College', link: '/institute/rpd-degree' },
+  { id: 'bcom', cat: 'degree', tag: 'Degree', title: 'Bachelor of Commerce', sub: 'B.Com.', inst: 'RPD Degree College', link: '/institute/rpd-degree' },
+  { id: 'bca', cat: 'degree', tag: 'Degree', title: 'Bachelor of Computer Applications', sub: 'BCA', inst: 'RPD Degree · BCA College, Chandgad', link: '/institute/bca-chandgad' },
+  { id: 'pucsci', cat: 'pu', tag: 'Pre-University', title: 'PUC Science', sub: 'Science stream', inst: 'GSS PU College', link: '/institute/gss-puc' },
+  { id: 'pucac', cat: 'pu', tag: 'Pre-University', title: 'PUC Arts & Commerce', sub: 'Arts and Commerce streams', inst: 'RPD PU College', link: '/institute/rpd-puc' },
+  { id: 'cert', cat: 'certificate', tag: 'Certificate', title: 'Certificate Courses', sub: 'Offered alongside degree studies', inst: 'GSS & RPD Degree', link: '/institute/gss-college' },
 ]
 
 export const homeSpaces = [

@@ -48,7 +48,7 @@ export default function FindProgramme() {
                 transition={{ duration: 0.35 }}
               >
                 <Link
-                  to="/programmes"
+                  to={p.link}
                   className="group flex h-full flex-col rounded-md border border-white/[0.18] bg-white/[0.06] p-[28px] transition-colors duration-200 hover:border-white/40 hover:bg-white/[0.11]"
                 >
                   <span className="self-start rounded-full border border-white/45 px-[10px] py-[3px] text-[9px] font-bold uppercase tracking-[0.1em]">

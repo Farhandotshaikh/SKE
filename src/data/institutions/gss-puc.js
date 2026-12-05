@@ -15,10 +15,15 @@ export default {
     main: {
         hero: {
             image: "",                       // empty falls back to the default arcade image
-            line1: "A Legacy",
-            line2: "Since 1966",
-            text: "One line about the college goes here.",
+            line1: "GSS",
+            line2: "College",
+            text: "Build a strong foundation in science, supported by practical learning and a dedicated faculty.",
         },
+        intro: [
+            "First paragraph about the college.",
+            "Second paragraph about the college.",
+        ],
+        introImage: "",
         quickLinks: [
             { icon: "book", title: "Academics", text: "Programmes and course combinations.", page: "academics" },
             { icon: "download", title: "Student Information", text: "Circulars, forms and results.", page: "student-information" },
@@ -26,10 +31,11 @@ export default {
             { icon: "award", title: "Admissions", text: "Eligibility, process and fees.", page: "admissions" },
         ],
         message: {
-            role: "Principal",
+            quote: "Placeholder: a short statement from the Principal.",
+            text: "Placeholder: the Principal's message.",
             name: "Principal Name",
+            role: "Principal, GSS College",
             photo: "",
-            text: "A short message from the principal goes here.",
         },
         programmes: [
             { icon: "flask", title: "Bachelor of Science (B.Sc.)", text: "Science degree with laboratory-based learning.", page: "academics" },
@@ -43,9 +49,9 @@ export default {
             { day: "02", month: "Nov", title: "Event title goes here", venue: "Campus" },
         ],
         facilities: [
-            { icon: "book", title: "Library", image: img.arcade },
-            { icon: "flask", title: "Science Laboratories", image: img.arcade },
-            { icon: "mic", title: "Auditorium", image: img.arcade },
+            { icon: "book", title: "Library", image: img.library },
+            { icon: "flask", title: "Science Laboratories", image: img.lab },
+            { icon: "mic", title: "Auditorium", image: img.auditorium },
         ],
     },
     about: {
@@ -275,15 +281,15 @@ export default {
     // Add inside each college's data file, next to main, about, structure, departments and studentCorner
     placements: {
         about: {
-            text: "Placeholder: how the placement cell works with students and employers.",
+            text: "The Placement Cell connects GSS students with employers and prepares them for the move from campus to career. It supports students from their first application to their final interview, through recruitment drives, training and industry interaction.",
             image: "",                              // empty falls back to a default image
         },
 
         // Stats strip: values are strings so you can write "00%", "00+", "000+"
         stats: [
-            { value: "00%", label: "Placement Rate" },
-            { value: "00+", label: "Recruiters" },
-            { value: "000+", label: "Offers" },
+            { value: "100%", label: "Placement Rate" },
+            { value: "50+", label: "Recruiters" },
+            { value: "1000+", label: "Offers" },
         ],
 
         // Companies That Visit: add a logo path to show the logo; the name shows when logo is empty
@@ -305,9 +311,9 @@ export default {
 
         // Career Preparation
         preparation: [
-            { icon: "briefcase", title: "Internship Opportunities", text: "Placeholder: internship partners and process." },
-            { icon: "users", title: "Soft Skills", text: "Placeholder: communication and workplace skills." },
-            { icon: "target", title: "Aptitude", text: "Placeholder: aptitude training and tests." },
+            { icon: "briefcase", title: "Internship Opportunities", text: "Internships with industry and research partners." },
+            { icon: "users", title: "Soft Skills", text: "Communication and personality development training." },
+            { icon: "target", title: "Aptitude", text: "Training and practice tests for placement drives." },
         ],
     },
     placementsHero: { image: "", line1: "Career", line2: "Placements", text: "One line about placements." },
@@ -378,23 +384,23 @@ export default {
         ],
     },
     iqacHero: { image: "", line1: "Internal Quality", line2: "Assurance Cell", text: "One line about the IQAC." },
-    facilitiesHero: { image: "", line1: "Campus", line2: "Facilities", text: "One line about the campus." },
-    // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements, admissions and iqac
     facilities: {
         // Filter chips: "All" is added automatically, so list only the categories
         categories: ["Academic", "Laboratories", "Sports", "Student Spaces"],
 
         // Each tile's category must match one in categories; it is also the small amber label on the tile
         items: [
-            { icon: "book", title: "Library", category: "Academic", image: "" },
-            { icon: "flask", title: "Science Laboratories", category: "Laboratories", image: "" },
-            { icon: "mic", title: "Auditorium", category: "Student Spaces", image: "" },
-            { icon: "trophy", title: "Sports Grounds", category: "Sports", image: "" },
-            { icon: "presentation", title: "Seminar Halls", category: "Academic", image: "" },
-            { icon: "compass", title: "Gardens", category: "Student Spaces", image: "" },
+            { icon: "book", title: "Library", category: "Academic", image: img.library },
+            { icon: "flask", title: "Science Laboratories", category: "Laboratories", image: img.lab },
+            { icon: "mic", title: "Auditorium", category: "Student Spaces", image: img.auditorium },
+            { icon: "trophy", title: "Football Ground Cricket Pitch", category: "Sports", image: img.sports },
+            { icon: "presentation", title: "Seminar Halls", category: "Academic", image: img.seminar },
+            { icon: "trophy", title: "Basketball Court", category: "Sports", image: img.sports },
+            { icon: "compass", title: "Gardens", category: "Student Spaces", image: img.gazebo },
             // ...more
         ],
     },
+    facilitiesHero: { image: img.auditorium, line1: "Infrastructure", line2: "& Facilities", text: "Select a facility to read more about it." },
     studentInformationHero: { image: "", line1: "Student", line2: "Information", text: "One line about student resources." },
     studentInformation: {
         categories: ["RTI Information", "Forms", "Circulars", "Reports", "Prospectus"],
@@ -576,18 +582,18 @@ export default {
     guidance: {
         // How We Support You: 5 cards, 3 across (the last row has 2, as in the design)
         support: [
-            { icon: "book", title: "Academic Mentoring", text: "Placeholder: how mentors support students." },
-            { icon: "users", title: "Counselling", text: "Placeholder: how counselling works." },
-            { icon: "briefcase", title: "Career Guidance", text: "Placeholder: career sessions and support." },
-            { icon: "target", title: "Entrance Examination Guidance", text: "Placeholder: preparation for entrance exams." },
-            { icon: "award", title: "Student Welfare", text: "Placeholder: welfare initiatives." },
+            { icon: "book", title: "Academic Mentoring", text: "Personal guidance from faculty at every stage." },
+            { icon: "users", title: "Counselling", text: "Support for academic and personal concerns." },
+            { icon: "briefcase", title: "Career Guidance", text: "Sessions with counsellors to plan your next step." },
+            { icon: "target", title: "Entrance Examination Guidance", text: "Preparation support for NEET, JEE, NDA and other exams." },
+            { icon: "award", title: "Student Welfare", text: "Scholarships, safety committees and wellness facilities." },
         ],
 
         // Getting Support: the 01, 02, 03 numbers are generated from the order
         process: [
-            { title: "Reach out", text: "Speak to your mentor or the guidance cell." },
-            { title: "Meet", text: "Book a time that suits you." },
-            { title: "Follow up", text: "Your mentor checks in on your progress." },
+            { title: "Reach out", text: "Tell your mentor or the guidance cell what you need." },
+            { title: "Meet", text: "Pick a time that works around your classes." },
+            { title: "Follow up", text: "Check in on progress and adjust your plan together." },
         ],
     },
     guidanceHero: { image: "", line1: "Guidance", line2: "& Mentoring", text: "Support for every stage of college life, from academics to careers." },

@@ -24,10 +24,26 @@ const visionMission = [
 
 // Add a `photo` path to any entry once real portraits are available.
 const governingBody = [
-  { name: 'President Name', role: 'President', photo: null },
-  { name: 'Vice President Name', role: 'Vice President', photo: null },
-  { name: 'Secretary Name', role: 'Secretary', photo: null },
-  { name: 'Treasurer Name', role: 'Treasurer', photo: null },
+  {
+    name: "Shri Kiran Thakur",
+    role: "Chairman",
+    photo: "/images/governing-council/Kiran Thakur.webp"
+  },
+  {
+    name: "Shri Madhukar Samant",
+    role: "Hon. Secretary",
+    photo: "/images/governing-council/Madhukar Samant.webp"
+  },
+  {
+    name: "Shri S. Y. Prabhu",
+    role: "Vice-Chairman",
+    photo: "/images/governing-council/S. Y. Prabhiu.webp"
+  },
+  {
+    name: "Shri Ashok V. Shanbhag",
+    role: "Vice-Chairman",
+    photo: "/images/governing-council/Ashok Shanbag.webp"
+  },
 ]
 
 const chairman = {
