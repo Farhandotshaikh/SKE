@@ -27,7 +27,7 @@ export default function Main() {
                 overlay="linear-gradient(90deg, rgba(57,49,133,0.9) 0%, rgba(57,49,133,0.62) 55%, rgba(38,31,115,0.38) 100%)"
                 line1={hero?.line1 ?? inst.name}
                 line2={hero?.line2}
-                className="min-h-[420px] lg:h-[441px]"
+                className="min-h-[640px] lg:h-[807px]"
             >
                 {hero?.text && (
                     <p className="mb-0 mt-7 max-w-[500px] font-display text-[18px] font-light italic leading-[1.6] text-white/90">

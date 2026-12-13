@@ -59,19 +59,19 @@ export const aboutMenu = [
 export const instMenu = {
   colleges: [
     {
-      title: 'GSS College',
+      title: 'Govindram Seksaria Science College (Autonomous)',
       to: '/institute/gss-college',
     },
     {
-      title: 'GSS PUC',
+      title: 'Govindram Seksaria PU Science College',
       to: '/institute/gss-puc',
     },
     {
-      title: 'RPD Degree',
+      title: 'Rani Parvati Devi College of Arts and Commerce (Autonomous)',
       to: '/institute/rpd-degree',
     },
     {
-      title: 'RPD PUC',
+      title: 'Rani Parvati Devi PU College of Arts and Commerce',
       to: '/institute/rpd-puc',
     },
     {
@@ -90,17 +90,17 @@ export const instMenu = {
 
 export const progMenu = {
   degree: [
-    { title: 'B.Sc.', sub: 'GSS Degree College' },
-    { title: 'B.A.', sub: 'RPD Degree College' },
-    { title: 'B.Com.', sub: 'RPD Degree College' },
-    { title: 'BCA', sub: 'RPD Degree · BCA College, Chandgad' },
+    { title: 'B.Sc.', sub: 'GSS Degree College', to: '/institute/gss-college' },
+    { title: 'B.A.', sub: 'RPD Degree College', to: '/institute/rpd-degree' },
+    { title: 'B.Com.', sub: 'RPD Degree College', to: '/institute/rpd-degree' },
+    { title: 'BCA', sub: 'RPD Degree · BCA College, Chandgad', to: '/institute/bca-chandgad' },
   ],
   pu: [
-    { title: 'Science', sub: 'GSS PU College' },
-    { title: 'Arts', sub: 'RPD PU College' },
-    { title: 'Commerce', sub: 'RPD PU College' },
+    { title: 'Science', sub: 'GSS PU College', to: '/institute/gss-puc' },
+    { title: 'Arts', sub: 'RPD PU College', to: '/institute/rpd-puc' },
+    { title: 'Commerce', sub: 'RPD PU College', to: '/institute/rpd-puc' },
   ],
-  certificate: [{ title: 'Certificate programmes', sub: 'Listed on each college’s Academics page' }],
+  certificate: [{ title: 'Certificate programmes', sub: 'Listed on each college’s Academics page', to: '/institute/gss-college' }],
 }
 
 export const navItems = [
@@ -118,14 +118,14 @@ export const navItems = [
 export const institutions = {
   colleges: [
     {
-      name: 'GSS College',
+      name: 'Govindram Seksaria Science College (Autonomous)',
       image: img.arcade,
       caption: 'Build a strong foundation in science, supported by practical learning & a dedicated faculty.',
       to: '/institute/gss-college',
     },
-    { name: 'GSS PUC', image: img.lab, caption: 'Two defining years in the science stream, with focused guidance for CET, NEET and JEE.', to: '/institute/gss-puc' },
-    { name: 'RPD Degree', image: img.courtyard, caption: 'Arts, commerce and computer applications on a campus rich with heritage.', to: '/institute/rpd-degree' },
-    { name: 'RPD PUC', image: img.corridor, caption: 'Arts and commerce streams with guidance at every stage of the journey.', to: '/institute/rpd-puc' },
+    { name: 'Govindram Seksaria PU Science College', image: img.lab, caption: 'Two defining years in the science stream, with focused guidance for CET, NEET and JEE.', to: '/institute/gss-puc' },
+    { name: 'Rani Parvati Devi College of Arts and Commerce (Autonomous)', image: img.courtyard, caption: 'Arts, commerce and computer applications on a campus rich with heritage.', to: '/institute/rpd-degree' },
+    { name: 'Rani Parvati Devi PU College of Arts and Commerce', image: img.corridor, caption: 'Arts and commerce streams with guidance at every stage of the journey.', to: '/institute/rpd-puc' },
     {
       name: 'BCA College, Chandgad',
       image: img.courtyard, // Replace with actual BCA image
@@ -175,15 +175,15 @@ export const testimonials = [
 /* ---------------- Programmes page ---------------- */
 
 export const programmes = [
-  { id: 'bsc', cat: 'degree', tag: 'Degree', icon: 'FlaskConical', title: 'Bachelor of Science (B.Sc.)', desc: 'Science degree with laboratory-based learning. Subject combinations are listed on the college page.', inst: 'GSS Degree College', instKey: 'GSS', image: img.lab },
-  { id: 'ba', cat: 'degree', tag: 'Degree', icon: 'BookOpen', title: 'Bachelor of Arts (B.A.)', desc: 'Humanities and social sciences, with language options.', inst: 'RPD Degree College', instKey: 'RPD', image: img.library },
-  { id: 'bcom', cat: 'degree', tag: 'Degree', icon: 'Briefcase', title: 'Bachelor of Commerce (B.Com.)', desc: 'Accounting, finance and business fundamentals.', inst: 'RPD Degree College', instKey: 'RPD', image: img.seminar },
-  { id: 'bca', cat: 'degree', tag: 'Degree', icon: 'Monitor', title: 'Bachelor of Computer Applications (BCA)', desc: 'Programming, databases and application development.', inst: 'RPD Degree College', instKey: 'RPD', image: img.exhibition },
-  { id: 'bcac', cat: 'degree', tag: 'Degree', icon: 'Cpu', title: 'BCA — Chandgad', desc: 'The BCA programme at the Society’s Chandgad college.', inst: 'BCA College, Chandgad', instKey: 'BCA', image: img.courtyard },
-  { id: 'pucsci', cat: 'pu', tag: 'Pre-University', icon: 'Target', title: 'PUC Science', desc: 'Science stream with CET, NEET and JEE preparation.', inst: 'GSS PU College', instKey: 'GSS', image: img.corridor },
-  { id: 'puccom', cat: 'pu', tag: 'Pre-University', icon: 'Calculator', title: 'PUC Commerce', desc: 'Commerce stream with accountancy and business studies.', inst: 'RPD PU College', instKey: 'RPD', image: img.auditorium },
-  { id: 'pucarts', cat: 'pu', tag: 'Pre-University', icon: 'Feather', title: 'PUC Arts', desc: 'Arts stream with history, economics and languages.', inst: 'RPD PU College', instKey: 'RPD', image: img.planting },
-  { id: 'cert', cat: 'certificate', tag: 'Certificate', icon: 'Award', title: 'Certificate Courses', desc: 'Short certificate programmes offered alongside degree studies.', inst: 'GSS & RPD Degree', instKey: 'BOTH', image: img.courtyard },
+  { id: 'bsc', cat: 'degree', tag: 'Degree', icon: 'FlaskConical', title: 'Bachelor of Science (B.Sc.)', desc: 'Science degree with laboratory-based learning. Subject combinations are listed on the college page.', inst: 'GSS Degree College', instKey: 'GSS', link: '/institute/gss-college', image: img.lab },
+  { id: 'ba', cat: 'degree', tag: 'Degree', icon: 'BookOpen', title: 'Bachelor of Arts (B.A.)', desc: 'Humanities and social sciences, with language options.', inst: 'RPD Degree College', instKey: 'RPD', link: '/institute/rpd-degree', image: img.library },
+  { id: 'bcom', cat: 'degree', tag: 'Degree', icon: 'Briefcase', title: 'Bachelor of Commerce (B.Com.)', desc: 'Accounting, finance and business fundamentals.', inst: 'RPD Degree College', instKey: 'RPD', link: '/institute/rpd-degree', image: img.seminar },
+  { id: 'bca', cat: 'degree', tag: 'Degree', icon: 'Monitor', title: 'Bachelor of Computer Applications (BCA)', desc: 'Programming, databases and application development.', inst: 'RPD Degree College', instKey: 'RPD', link: '/institute/rpd-degree', image: img.exhibition },
+  { id: 'bcac', cat: 'degree', tag: 'Degree', icon: 'Cpu', title: 'BCA — Chandgad', desc: 'The BCA programme at the Society’s Chandgad college.', inst: 'BCA College, Chandgad', instKey: 'BCA', link: '/institute/bca-chandgad', image: img.courtyard },
+  { id: 'pucsci', cat: 'pu', tag: 'Pre-University', icon: 'Target', title: 'PUC Science', desc: 'Science stream with CET, NEET and JEE preparation.', inst: 'GSS PU College', instKey: 'GSS', link: '/institute/gss-puc', image: img.corridor },
+  { id: 'puccom', cat: 'pu', tag: 'Pre-University', icon: 'Calculator', title: 'PUC Commerce', desc: 'Commerce stream with accountancy and business studies.', inst: 'RPD PU College', instKey: 'RPD', link: '/institute/rpd-puc', image: img.auditorium },
+  { id: 'pucarts', cat: 'pu', tag: 'Pre-University', icon: 'Feather', title: 'PUC Arts', desc: 'Arts stream with history, economics and languages.', inst: 'RPD PU College', instKey: 'RPD', link: '/institute/rpd-puc', image: img.planting },
+  { id: 'cert', cat: 'certificate', tag: 'Certificate', icon: 'Award', title: 'Certificate Courses', desc: 'Short certificate programmes offered alongside degree studies.', inst: 'GSS & RPD Degree', instKey: 'BOTH', link: '/institute/gss-college', image: img.courtyard },
 ]
 
 export const whyStudy = [

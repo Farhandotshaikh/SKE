@@ -104,7 +104,7 @@ export default function Programmes() {
                   transition={{ duration: 0.4 }}
                   className="h-full"
                 >
-                  <Link to="/institutions" className="group flex h-full flex-col lg:min-h-[472px]">
+                  <Link to={p.link} className="group flex h-full flex-col lg:min-h-[472px]">
                     <div className="relative aspect-[405/272] overflow-hidden bg-sand">
                       <img src={p.image} alt="" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                       <span className="absolute left-0 top-0 grid h-11 w-11 place-items-center bg-white text-primary">

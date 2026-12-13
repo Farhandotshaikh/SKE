@@ -47,23 +47,11 @@ function InstitutionsPanel() {
         <div>
           <div className="eyebrow mb-3 text-primary">Colleges</div>
           {instMenu.colleges.map((c) => (
-            <div key={c.title} className="border-b border-[var(--color-line)] py-[18px] first:pt-3">
-              <Link to={c.to} className="group inline-flex items-center gap-2 font-display text-[20px] leading-tight text-primary">
-                {c.title}
-                <ArrowUpRight size={12} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-              </Link>
-              <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
-                {(c.links || []).map((l) => (
-                  <Link
-                    key={l}
-                    to={`${c.to}/${l.toLowerCase().replace(/\s+/g, '-')}`}
-                    className="text-[12.5px] text-[#555] transition-colors hover:text-primary"
-                  >
-                    {l}
-                  </Link>
-                ))}
-              </div>
-            </div>
+
+            <Link to={c.to} className="group flex items-center justify-between gap-4 border-b border-[var(--color-line)] py-[13px] text-[14.5px] font-medium leading-[1.25] text-ink transition-colors hover:text-primary">
+              {c.title}
+              <ArrowUpRight size={12} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </Link>
           ))}
         </div>
 
@@ -98,7 +86,7 @@ function ProgrammesPanel() {
     <div>
       <div className="eyebrow mb-5 text-primary">{label}</div>
       {items.map((p) => (
-        <Link key={p.title} to="/programmes" className="group mb-[18px] block">
+        <Link key={p.title} to={p.to} className="group mb-[18px] block">
           <span className="block font-display text-[18px] font-medium leading-tight text-primary transition-colors group-hover:text-primary-dark">
             {p.title}
           </span>
@@ -290,7 +278,7 @@ export default function Navbar() {
                   {n.menu === 'programmes' && mobileSub === 'programmes' && (
                     <div className="pb-3 pl-3">
                       {[...progMenu.degree, ...progMenu.pu, ...progMenu.certificate].map((p) => (
-                        <Link key={p.title} to="/programmes" className="block py-2 text-[14px] text-[#444]">
+                        <Link key={p.title} to={p.to} onClick={() => setMobile(false)} className="block py-2 text-[14px] text-[#444]">
                           {p.title} <span className="text-[12px] text-[#9a9ba3]">· {p.sub}</span>
                         </Link>
                       ))}

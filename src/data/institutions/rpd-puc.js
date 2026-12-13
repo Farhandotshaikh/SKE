@@ -15,9 +15,9 @@ export default {
     main: {
         hero: {
             image: "",                       // empty falls back to the default arcade image
-            line1: "A Legacy",
-            line2: "Since 1966",
-            text: "One line about the college goes here.",
+            line1: "Rani Parvati Devi PU College",
+            line2: "of Arts and Commerce",
+            text: "Pre-university study in arts and commerce, with guidance for what comes next.",
         },
         quickLinks: [
             { icon: "book", title: "Academics", text: "Programmes and course combinations.", page: "academics" },

@@ -17,8 +17,8 @@ export default {
   main: {
     hero: {
       image: "",                       // empty falls back to the default arcade image
-      line1: "GSS",
-      line2: "College",
+      line1: "Govindram Seksaria",
+      line2: "Science College (Autonomous)",
       text: "Build a strong foundation in science, supported by practical learning and a dedicated faculty.",
     },
     intro: [

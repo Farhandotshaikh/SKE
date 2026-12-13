@@ -1,7 +1,7 @@
 import { img } from '../site'
 export default {
     slug: "gss-puc",
-    name: "GSS PUC",
+    name: "Govindram Seksaria PU Science College",
     logo: "/images/gss-logo.webp",
     contact: { phone: "+91 00000 00000", email: "info@yourdomain.org" },
 
@@ -15,9 +15,9 @@ export default {
     main: {
         hero: {
             image: "",                       // empty falls back to the default arcade image
-            line1: "GSS",
-            line2: "College",
-            text: "Build a strong foundation in science, supported by practical learning and a dedicated faculty.",
+            line1: "Govindram Seksaria PU",
+            line2: "Science College",
+            text: "Pre-university study with focused preparation for CET, NEET, JEE and NDA.",
         },
         intro: [
             "First paragraph about the college.",

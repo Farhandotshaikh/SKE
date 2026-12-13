@@ -15,9 +15,9 @@ export default {
     main: {
         hero: {
             image: "",                       // empty falls back to the default arcade image
-            line1: "A Legacy",
-            line2: "Since 1966",
-            text: "One line about the college goes here.",
+            line1: "Rani Parvati Devi College of",
+            line2: "Arts and Commerce (Autonomous)",
+            text: "Degree programmes in arts, commerce and computer applications at the Society’s first college.",
         },
         quickLinks: [
             { icon: "book", title: "Academics", text: "Programmes and course combinations.", page: "academics" },
