@@ -393,15 +393,15 @@ export default {
     // Add inside each college's data file, next to main, about, structure, departments and studentCorner
     placements: {
         about: {
-            text: "Placeholder: how the placement cell works with students and employers.",
+            text: "The Placement Cell connects RPD students with employers and prepares them for the move from campus to career. It supports students from their first application to their final interview, through recruitment drives, training and industry interaction.",
             image: "",                              // empty falls back to a default image
         },
 
         // Stats strip: values are strings so you can write "00%", "00+", "000+"
         stats: [
-            { value: "00%", label: "Placement Rate" },
-            { value: "00+", label: "Recruiters" },
-            { value: "000+", label: "Offers" },
+            { value: "100%", label: "Placement Rate" },
+            { value: "50+", label: "Recruiters" },
+            { value: "1000+", label: "Offers" },
         ],
 
         // Companies That Visit: add a logo path to show the logo; the name shows when logo is empty
@@ -423,54 +423,130 @@ export default {
 
         // Career Preparation
         preparation: [
-            { icon: "briefcase", title: "Internship Opportunities", text: "Placeholder: internship partners and process." },
-            { icon: "users", title: "Soft Skills", text: "Placeholder: communication and workplace skills." },
-            { icon: "target", title: "Aptitude", text: "Placeholder: aptitude training and tests." },
+            { icon: "briefcase", title: "Internship Opportunities", text: "Internships with industry and research partners." },
+            { icon: "users", title: "Soft Skills", text: "Communication and personality development training" },
+            { icon: "target", title: "Aptitude", text: "Training and practice tests for placement drives." },
         ],
     },
     placementsHero: { image: "", line1: "Career", line2: "Placements", text: "One line about placements." },
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner and placements
+
     admissions: {
-        // "Why GSS College?": the heading uses the college name automatically
+        // Why Rani Parveti Devi College?
         why: [
-            { icon: "landmark", title: "A Heritage Campus", text: "Part of the SKE Society since 1966." },
-            { icon: "flask", title: "Practical Learning", text: "Laboratory-based science education." },
-            { icon: "users", title: "Dedicated Faculty", text: "Placeholder: faculty mentoring and support." },
+            {
+                icon: "landmark",
+                title: "Heritage Campus",
+                text: "8+ decades of science education since 1944."
+            },
+            {
+                icon: "flask",
+                title: "Practical Learning",
+                text: "Well-equipped classrooms, libraries and field visits."
+            },
+            {
+                icon: "users",
+                title: "Dedicated Faculty",
+                text: "Qualified faculty who guide every student."
+            },
         ],
 
-        // Eligibility table
-        eligibilityNote: "Placeholder criteria, to be confirmed by the college.",
+        // Eligibility
+        eligibilityNote: "Minimum qualifications for each programme at RPD.",
         eligibility: [
-            { programme: "B.Sc.", qualification: "Pre-university", criteria: "To be confirmed", intake: "00" },
-            { programme: "Certificate Courses", qualification: "To be confirmed", criteria: "To be confirmed", intake: "00" },
+            {
+                programme: "B.A.",
+                qualification: "Pass in PUC II / 10+2 (any stream: Arts, Commerce or Science) from the Karnataka PU Board or an equivalent recognised board",
+                criteria: "Merit in qualifying exam",
+                intake: "To be announced"
+            },
+            {
+                programme: "B.Com",
+                qualification: "Pass in PUC II / 10+2 (any stream) from the Karnataka PU Board or an equivalent recognised board",
+                criteria: "Merit in qualifying exam",
+                intake: "To be announced"
+            },
+            {
+                programme: "B.B.A.",
+                qualification: "Pass in PUC II / 10+2 (Arts, Commerce or Science), or an equivalent such as a Government-recognised 2-year job-oriented diploma or a 3-year polytechnic diploma",
+                criteria: "Merit in qualifying exam",
+                intake: "To be announced"
+            },
         ],
 
-        // Admission Process: the 01, 02, 03... numbers are generated from the order
+        // Admission Process
         process: [
-            { title: "Apply", text: "Fill in the application form." },
-            { title: "Submit documents", text: "Hand in the required documents." },
-            { title: "Verification", text: "The college reviews your application." },
-            { title: "Pay fees", text: "Confirm your place." },
+            {
+                title: "Apply",
+                text: "Fill in the online application form."
+            },
+            {
+                title: "Submit documents",
+                text: "Bring originals and copies for review."
+            },
+            {
+                title: "Verification",
+                text: "The college checks your application."
+            },
+            {
+                title: "Pay fees",
+                text: "Pay the fees to confirm your seat."
+            },
         ],
 
         // Documents Required
         documents: [
-            { title: "Marks cards", text: "Placeholder: originals and copies." },
-            { title: "Transfer certificate", text: "Placeholder: from previous institution." },
-            { title: "Identity proof", text: "Placeholder: accepted documents." },
-            { title: "Photographs", text: "Placeholder: number and size." },
-            { title: "Caste certificate", text: "Placeholder: where applicable." },
-            { title: "Migration certificate", text: "Placeholder: where applicable." },
+            {
+                title: "Marks cards",
+                text: "Originals and attested copies."
+            },
+            {
+                title: "Transfer certificate",
+                text: "From your previous institution."
+            },
+            {
+                title: "Identity proof",
+                text: "Aadhaar or another valid ID."
+            },
+            {
+                title: "Photographs",
+                text: "Recent passport-size photos."
+            },
+            {
+                title: "Caste certificate",
+                text: "Required for reserved categories."
+            },
+            {
+                title: "Migration certificate",
+                text: "For students from other boards."
+            },
         ],
 
         // Fees Information
-        feesNote: "Amounts below are placeholders.",
-        feeFile: "",                                  // PDF path; an empty value hides "Download fee structure"
+        feesNote: "Fee details will be announced by the college.",
+        feeFile: "",
         fees: [
-            { programme: "B.Sc.", tuition: "₹ 00,000", other: "₹ 0,000", total: "₹ 00,000" },
-            { programme: "Certificate Courses", tuition: "₹ 0,000", other: "₹ 000", total: "₹ 0,000" },
+            {
+                programme: "B.A.",
+                tuition: "To be announced",
+                other: "To be announced",
+                total: "To be announced"
+            },
+            {
+                programme: "B.Com",
+                tuition: "To be announced",
+                other: "To be announced",
+                total: "To be announced"
+            },
+            {
+                programme: "B.B.A.",
+                tuition: "To be announced",
+                other: "To be announced",
+                total: "To be announced"
+            },
         ],
     },
+
     admissionsHero: { image: "", line1: "Admissions", line2: "2026-27", text: "One line about admissions." },
     iqacHero: { image: "", line1: "Internal Quality", line2: "Assurance Cell", text: "One line about the IQAC." },
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements and admissions
@@ -693,21 +769,52 @@ export default {
 
     guidanceHero: { image: "", line1: "Guidance", line2: "& Mentoring", text: "Support for every stage of college life, from academics to careers." },
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements, admissions, iqac, facilities and studentInformation
+
     guidance: {
-        // How We Support You: 5 cards, 3 across (the last row has 2, as in the design)
+        // How We Support You
         support: [
-            { icon: "book", title: "Academic Mentoring", text: "Placeholder: how mentors support students." },
-            { icon: "users", title: "Counselling", text: "Placeholder: how counselling works." },
-            { icon: "briefcase", title: "Career Guidance", text: "Placeholder: career sessions and support." },
-            { icon: "target", title: "Entrance Examination Guidance", text: "Placeholder: preparation for entrance exams." },
-            { icon: "award", title: "Student Welfare", text: "Placeholder: welfare initiatives." },
+            {
+                icon: "book",
+                title: "Academic Mentoring",
+                text: "Personal guidance from faculty at every stage."
+            },
+            {
+                icon: "users",
+                title: "Counselling",
+                text: "Support for academic and personal concerns."
+            },
+            {
+                icon: "briefcase",
+                title: "Career Guidance",
+                text: "Sessions with counsellors to plan your next step."
+            },
+            {
+                icon: "target",
+                title: "Entrance Examination Guidance",
+                text: "Preparation support for CA, CS and other exams."
+            },
+            {
+                icon: "award",
+                title: "Student Welfare",
+                text: "Scholarships, safety committees and wellness facilities."
+            },
         ],
 
-        // Getting Support: the 01, 02, 03 numbers are generated from the order
+        // Getting Support
         process: [
-            { title: "Reach out", text: "Speak to your mentor or the guidance cell." },
-            { title: "Meet", text: "Book a time that suits you." },
-            { title: "Follow up", text: "Your mentor checks in on your progress." },
+            {
+                title: "Reach out",
+                text: "Tell your mentor or the guidance cell what you need."
+            },
+            {
+                title: "Meet",
+                text: "Pick a time that works around your classes."
+            },
+            {
+                title: "Follow up",
+                text: "Check in on progress and adjust your plan together."
+            },
         ],
     },
+
 };

@@ -7,9 +7,9 @@ export default {
 
     // Enabled pages (Main is always available)
     pages: [
-        "about", "academics", "student-corner", "facilities",
-        "placements", "admissions", "iqac", "student-information", "organisational-structure", "academic-resources",
-        "department", "student-guidance"
+        "about", "academics", "facilities",
+         "admissions", "iqac", "organisational-structure", "academic-resources",
+        "department",
     ],
 
     main: {
