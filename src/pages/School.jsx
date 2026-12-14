@@ -61,7 +61,12 @@ function AboutSchool({ school }) {
       <div className="wrap grid items-center gap-12 lg:grid-cols-[1fr_600px] lg:gap-20">
         <Reveal>
           <Heading line1="About" line2="the School." />
-          <p className="mb-0 mt-6 max-w-[600px] text-[16px] leading-[26px] text-text2">{school.about}</p>
+          <p className="mb-0 mt-6 max-w-[600px] text-[16px] leading-[26px] text-text2">{school.about[0]}</p>
+          <p className="mb-0 mt-6 max-w-[600px] text-[16px] leading-[26px] text-text2">{school.about[1]}</p>
+          <p className="mb-0 mt-6 max-w-[600px] text-[16px] leading-[26px] text-text2">{school.about[2]}</p>
+          <p className="mb-0 mt-6 max-w-[600px] text-[16px] leading-[26px] text-text2">{school.about[3]}</p>
+          <p className="mb-0 mt-6 max-w-[600px] text-[16px] leading-[26px] text-text2">{school.about[4]}</p>
+          <p className="mb-0 mt-6 max-w-[600px] text-[16px] leading-[26px] text-text2">{school.about[5]}</p>
         </Reveal>
         <Reveal delay={0.1}>
           <img src={school.image} alt={school.name} className="aspect-[600/420] w-full object-cover" />

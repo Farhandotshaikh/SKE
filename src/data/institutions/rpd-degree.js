@@ -114,136 +114,254 @@ export default {
     },
     departments: [
         {
-            slug: "department-1",                    // used by the filter chip and the URL hash
-            name: "Department 1",                    // chip label (the overview heading uses the same name)
-            overview: "Placeholder: a short overview of the department, its focus and its teaching approach.",
-            image: "",                               // empty falls back to a default image
+            slug: "department-1",
+            name: "English",
+            overview: "The Department of English introduces students to literature from around the world, covering poetry, drama, fiction and prose. Through close reading, discussions and writing, students develop critical thinking and effective communication skills valuable across careers.",
+            image: "",
             facilities: [
-                { icon: "flask", title: "Laboratory", image: "" },
-                { icon: "book", title: "Library corner", image: "" },
-                { icon: "presentation", title: "Seminar room", image: "" },
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
             ],
             faculty: [
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
+                {
+                    name: "Miss Rita V. Banagar",
+                    role: "Assistant Professor & Head, Department of English",
+                    detail: "M.A. (English), B.Ed., UGC NET, K-SET",
+                    photo: ""
+                },
+                {
+                    name: "Miss Snehal K. Chougule",
+                    role: "Assistant Professor",
+                    detail: "M.A. (English), B.Ed.",
+                    photo: ""
+                },
             ],
-            activities: [
-                { icon: "users", title: "Activity title", text: "Placeholder: short description." },
-                { icon: "award", title: "Achievement title", text: "Placeholder: short description." },
-                { icon: "trophy", title: "Achievement title", text: "Placeholder: short description." },
-            ],
+            activities: [],
         },
         {
             slug: "department-2",
-            name: "Department 2",
-            overview: "Placeholder: a short overview of the department, its focus and its teaching approach.",
+            name: "Kannada",
+            overview: "The Department of Kannada explores the richness of Kannada language and literature, from classical texts to modern writing. Students develop a deeper understanding of the language and the cultural heritage of the region.",
             image: "",
             facilities: [
-                { icon: "flask", title: "Laboratory", image: "" },
-                { icon: "book", title: "Library corner", image: "" },
-                { icon: "presentation", title: "Seminar room", image: "" },
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
             ],
             faculty: [
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
+                {
+                    name: "Dr. H.B. Kolkar",
+                    role: "Associate Professor & Head, Department of Kannada",
+                    detail: "M.A., B.Ed., Ph.D., NET, PGDC in Linguistics",
+                    photo: ""
+                },
+                {
+                    name: "Mrs. Indira P. Holkar",
+                    role: "Lecturer",
+                    detail: "M.A., B.Ed., KSET, NET",
+                    photo: ""
+                },
             ],
-            activities: [
-                { icon: "users", title: "Activity title", text: "Placeholder: short description." },
-                { icon: "award", title: "Achievement title", text: "Placeholder: short description." },
-                { icon: "trophy", title: "Achievement title", text: "Placeholder: short description." },
-            ],
+            activities: [],
         },
         {
             slug: "department-3",
-            name: "Department 3",
-            overview: "Placeholder: a short overview of the department, its focus and its teaching approach.",
+            name: "Marathi",
+            overview: "The Department of Marathi introduces students to Marathi literature, language and traditions. Teaching combines the study of literary works with attention to language, helping students appreciate Marathi as both an art and a living tradition.",
             image: "",
             facilities: [
-                { icon: "flask", title: "Laboratory", image: "" },
-                { icon: "book", title: "Library corner", image: "" },
-                { icon: "presentation", title: "Seminar room", image: "" },
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
             ],
             faculty: [
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
+                {
+                    name: "Miss Lata Kanbarkar",
+                    role: "Lecturer",
+                    detail: "M.A. (Marathi), B.Ed.",
+                    photo: ""
+                },
+                {
+                    name: "Mr. Parasu D. Gawade",
+                    role: "Lecturer",
+                    detail: "M.A., B.Ed., MPA (Master in Performing Dramatics – Theatre Arts)",
+                    photo: ""
+                },
             ],
-            activities: [
-                { icon: "users", title: "Activity title", text: "Placeholder: short description." },
-                { icon: "award", title: "Achievement title", text: "Placeholder: short description." },
-                { icon: "trophy", title: "Achievement title", text: "Placeholder: short description." },
-            ],
+            activities: [],
         },
         {
             slug: "department-4",
-            name: "Department 4",
-            overview: "Placeholder: a short overview of the department, its focus and its teaching approach.",
+            name: "Hindi",
+            overview: "The Department of Hindi offers students a grounding in Hindi language and literature across poetry, prose and drama. Students develop fluency and literary insight in one of India's most widely spoken languages.",
             image: "",
             facilities: [
-                { icon: "flask", title: "Laboratory", image: "" },
-                { icon: "book", title: "Library corner", image: "" },
-                { icon: "presentation", title: "Seminar room", image: "" },
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
             ],
             faculty: [
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
+                {
+                    name: "Mrs. Roopa Japtisanadi",
+                    role: "Assistant Professor & Head, Department of Hindi",
+                    detail: "M.A., B.Ed., Ph.D. (Pursuing)",
+                    photo: ""
+                },
             ],
-            activities: [
-                { icon: "users", title: "Activity title", text: "Placeholder: short description." },
-                { icon: "award", title: "Achievement title", text: "Placeholder: short description." },
-                { icon: "trophy", title: "Achievement title", text: "Placeholder: short description." },
-            ],
+            activities: [],
         },
         {
             slug: "department-5",
-            name: "Department 5",
-            overview: "Placeholder: a short overview of the department, its focus and its teaching approach.",
+            name: "History",
+            overview: "The Department of History helps students understand how the past has shaped the present, from ancient civilisations to the modern world. Students learn to read sources critically, evaluate evidence and form well-argued perspectives.",
             image: "",
             facilities: [
-                { icon: "flask", title: "Laboratory", image: "" },
-                { icon: "book", title: "Library corner", image: "" },
-                { icon: "presentation", title: "Seminar room", image: "" },
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
             ],
             faculty: [
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
+                {
+                    name: "Mr. Ajay Hiremath",
+                    role: "Lecturer",
+                    detail: "M.A., SLET, Diploma in Epigraphy",
+                    photo: ""
+                },
             ],
-            activities: [
-                { icon: "users", title: "Activity title", text: "Placeholder: short description." },
-                { icon: "award", title: "Achievement title", text: "Placeholder: short description." },
-                { icon: "trophy", title: "Achievement title", text: "Placeholder: short description." },
-            ],
+            activities: [],
         },
         {
             slug: "department-6",
-            name: "Department 6",
-            overview: "Placeholder: a short overview of the department, its focus and its teaching approach.",
+            name: "Political Science",
+            overview: "The Department of Political Science examines how power, government and public institutions work in India and around the world. Students study political ideas, constitutions and current affairs, preparing them to engage thoughtfully as informed citizens.",
             image: "",
             facilities: [
-                { icon: "flask", title: "Laboratory", image: "" },
-                { icon: "book", title: "Library corner", image: "" },
-                { icon: "presentation", title: "Seminar room", image: "" },
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
             ],
             faculty: [
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
-                { name: "Faculty Name", role: "Designation", detail: "One-line detail.", photo: "" },
+                {
+                    name: "Shri Abhijeet Patil",
+                    role: "Assistant Professor & Head, Department of Political Science",
+                    detail: "M.A., NET, K-SET, MH-SET",
+                    photo: ""
+                },
             ],
-            activities: [
-                { icon: "users", title: "Activity title", text: "Placeholder: short description." },
-                { icon: "award", title: "Achievement title", text: "Placeholder: short description." },
-                { icon: "trophy", title: "Achievement title", text: "Placeholder: short description." },
+            activities: [],
+        },
+        {
+            slug: "department-7",
+            name: "Sociology",
+            overview: "The Department of Sociology studies society, how communities form, how institutions shape everyday life and how social change happens. Students learn to examine familiar social patterns through fresh analytical perspectives.",
+            image: "",
+            facilities: [
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
             ],
+            faculty: [
+                {
+                    name: "Dr. Sharmila B. Sambhaji",
+                    role: "Assistant Professor",
+                    detail: "M.A., B.Ed., Ph.D., NET",
+                    photo: ""
+                },
+            ],
+            activities: [],
+        },
+        {
+            slug: "department-8",
+            name: "Economics",
+            overview: "The Department of Economics introduces students to how individuals, businesses and governments make choices about resources. Students develop a clear understanding of economic principles and learn to apply them to real-world issues in India and the wider economy.",
+            image: "",
+            facilities: [
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
+            ],
+            faculty: [
+                {
+                    name: "Dr. Prasanna B. Joshi",
+                    role: "Assistant Professor",
+                    detail: "M.A. (Economics), P.G.D.C.A.",
+                    photo: ""
+                },
+                {
+                    name: "Mr. Jyotiba Bachikar",
+                    role: "Assistant Professor",
+                    detail: "M.A. (Economics)",
+                    photo: ""
+                },
+            ],
+            activities: [],
+        },
+        {
+            slug: "department-9",
+            name: "Geography",
+            overview: "The Department of Geography explores the relationship between people and the physical world, from landforms and climate to population and settlement. Students learn to read maps, analyse places and understand environmental challenges facing communities today.",
+            image: "",
+            facilities: [
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
+            ],
+            faculty: [
+                {
+                    name: "Dr. Abhay M. Patil",
+                    role: "Assistant Professor & Head, Department of Geography",
+                    detail: "M.A., Ph.D.",
+                    photo: ""
+                },
+                {
+                    name: "Dr. M.S. Kurni",
+                    role: "Assistant Professor",
+                    detail: "M.A., B.Ed., PGDE, Ph.D.",
+                    photo: ""
+                },
+                {
+                    name: "Dr. S.I. Kittali",
+                    role: "Assistant Professor",
+                    detail: "M.A., B.Ed., M.Phil.",
+                    photo: ""
+                },
+            ],
+            activities: [],
+        },
+        {
+            slug: "department-10",
+            name: "Commerce",
+            overview: "The Department of Commerce gives students a solid foundation in accounting, finance, taxation and business practice. The programme prepares students for careers in business, banking and finance, as well as further professional studies.",
+            image: "",
+            facilities: [
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
+            ],
+            faculty: [],
+            activities: [],
+        },
+        {
+            slug: "department-11",
+            name: "Business Administration (BBA)",
+            overview: "The Department of Business Administration prepares students to understand and manage organisations through studies in management, marketing, finance and human resources. The three-year BBA programme combines business theory with practical exposure, including an industry-level project in the fifth semester. It prepares students for employment, entrepreneurship and further studies such as MBA, M.Com, CA, CS and competitive examinations like IAS and KPSC.",
+            image: "",
+            facilities: [
+                { icon: "book-open", title: "Library", image: "" },
+                { icon: "presentation", title: "Auditorium", image: "" },
+            ],
+            faculty: [
+                {
+                    name: "Shri S.S. Shimangoudar",
+                    role: "Head, Department of Business Administration",
+                    detail: "B.Sc., PGDM, LLB (Spl.)",
+                    photo: ""
+                },
+                {
+                    name: "Miss Sonal Dilip Kalburgi",
+                    role: "Assistant Professor",
+                    detail: "B.Com, MBA (Finance), UGC NET (Management), M.Com (External)",
+                    photo: ""
+                },
+                {
+                    name: "Shri Nandakeshwar V. Hiremath",
+                    role: "Assistant Professor",
+                    detail: "MBA",
+                    photo: ""
+                },
+            ],
+            activities: [],
         },
     ],
     departmentsHero: { image: "", line1: "Our", line2: "Departments", text: "One line about the departments." },
