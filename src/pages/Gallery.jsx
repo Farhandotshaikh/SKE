@@ -1,5 +1,6 @@
 // src/pages/Gallery.jsx
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
+import { getGalleryAlbums } from '../api/wordpress'
 import { Link } from 'react-router-dom'
 import Breadcrumb from '../components/Breadcrumb'
 import ApplyCTA from '../components/ApplyCTA'
@@ -74,6 +75,26 @@ function AlbumTile({ album }) {
 export default function Gallery() {
   const [active, setActive] = useState('All')
   const [visible, setVisible] = useState(PAGE_SIZE)
+  const [albums, setAlbums] = useState([])
+  const [loading, setLoading] = useState(true)
+  const [error, setError] = useState('')
+
+  useEffect(() => {
+    const fetchAlbums = async () => {
+      try {
+        setLoading(true)
+        const data = await getGalleryAlbums()
+        setAlbums(data)
+      } catch (err) {
+        console.error('Gallery fetch error:', err)
+        setError('Unable to load gallery. Please try again later.')
+      } finally {
+        setLoading(false)
+      }
+    }
+
+    fetchAlbums()
+  }, [])
 
   const chips = ['All', ...filters]
   const matching =
@@ -111,11 +132,10 @@ export default function Gallery() {
                   type="button"
                   onClick={() => select(c)}
                   aria-pressed={on}
-                  className={`rounded-full border px-4 py-[9px] text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors ${
-                    on
-                      ? 'border-primary bg-primary text-white'
-                      : 'border-line bg-white text-[#0b0b1e] hover:border-primary hover:text-primary'
-                  }`}
+                  className={`rounded-full border px-4 py-[9px] text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors ${on
+                    ? 'border-primary bg-primary text-white'
+                    : 'border-line bg-white text-[#0b0b1e] hover:border-primary hover:text-primary'
+                    }`}
                 >
                   {c}
                 </button>
@@ -123,12 +143,21 @@ export default function Gallery() {
             })}
           </div>
 
-          {shown.length ? (
+
+          {loading ? (
+            <p className="mt-10 text-[14px] text-text2">
+              Loading gallery...
+            </p>
+          ) : error ? (
+            <p className="mt-10 text-[14px] text-text2">
+              {error}
+            </p>
+          ) : shown.length ? (
             <>
-              {/* key remounts the grid on a filter change so the reveal animations replay */}
+              {/* key remounts the grid on a filter change */}
               <div key={active} className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {shown.map((a, i) => (
-                  <Reveal key={`${a.title}-${i}`} delay={(i % PAGE_SIZE) * 0.05}>
+                  <Reveal key={`${a.id}-${i}`} delay={(i % PAGE_SIZE) * 0.05}>
                     <AlbumTile album={a} />
                   </Reveal>
                 ))}
@@ -147,8 +176,11 @@ export default function Gallery() {
               )}
             </>
           ) : (
-            <p className="mt-10 text-[14px] text-text2">No albums here yet.</p>
+            <p className="mt-10 text-[14px] text-text2">
+              No albums here yet.
+            </p>
           )}
+
         </div>
       </section>
 
