@@ -33,6 +33,7 @@ const NAV = [
   { page: "placements", label: "Placements" },
   { page: "admissions", label: "Admissions" },
   { page: "iqac", label: "IQAC" },
+  { page: "exam-prep", label: "Exam Prep" },
 ];
 
 function buildNav(inst) {

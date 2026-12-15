@@ -18,6 +18,8 @@ import GoverningCouncil from './pages/GoverningCouncil'
 import Gallery from './pages/Gallery'
 import Feedback from './pages/Feedback'
 
+import NewsDetail from './pages/NewsDetail'
+
 function ScrollToTopOnRoute() {
   const { pathname } = useLocation()
   useEffect(() => {
@@ -29,33 +31,35 @@ function ScrollToTopOnRoute() {
 export default function App() {
   return (
     <>
-        <Routes>
-          <Route element={<SiteLayout />}>
-            <Route path="/" element={<Home />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/Institutions" element={<Institutions />} />
-            <Route path="/programmes" element={<Programmes />} />
-            <Route path="/facilities" element={<Facilities />} />
-            <Route path="/Contact" element={<Contact />} />
-            <Route path="/Alumni" element={<Alumni />} />
-            <Route path="/news-events" element={<NewsEvents />} />
-            <Route path="/institutions/:slug" element={<School />} />
-            <Route path="/about/governing-council" element={<GoverningCouncil />} />
-            <Route path="/gallery" element={<Gallery />} />
-            <Route path="/feedback" element={<Feedback />} />
-          </Route>
+      <Routes>
+        <Route element={<SiteLayout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/Institutions" element={<Institutions />} />
+          <Route path="/programmes" element={<Programmes />} />
+          <Route path="/facilities" element={<Facilities />} />
+          <Route path="/Contact" element={<Contact />} />
+          <Route path="/Alumni" element={<Alumni />} />
+          <Route path="/news-events" element={<NewsEvents />} />
+          <Route path="/institutions/:slug" element={<School />} />
+          <Route path="/about/governing-council" element={<GoverningCouncil />} />
+          <Route path="/gallery" element={<Gallery />} />
+          <Route path="/feedback" element={<Feedback />} />
+          <Route path="/news-events" element={<NewsEvents />} />
+          <Route path="/news-events/:slug" element={<NewsDetail />} />
+        </Route>
 
-          {/* Group 2: institute sub-sites (InstitutionNavbar, per-college logo and name) */}
-          <Route path="institute/:institute" element={<InstitutionLayout />}>
-            {/* /institute/gss-college -> Main page */}
-            <Route index element={<InstitutionPage />} />
-            {/* /institute/gss-college/admissions, /iqac, /placements ... */}
-            <Route path=":page" element={<InstitutionPage />} />
-          </Route>
+        {/* Group 2: institute sub-sites (InstitutionNavbar, per-college logo and name) */}
+        <Route path="institute/:institute" element={<InstitutionLayout />}>
+          {/* /institute/gss-college -> Main page */}
+          <Route index element={<InstitutionPage />} />
+          {/* /institute/gss-college/admissions, /iqac, /placements ... */}
+          <Route path=":page" element={<InstitutionPage />} />
+        </Route>
 
-          <Route path="*" element={<ComingSoon />} />
+        <Route path="*" element={<ComingSoon />} />
 
-        </Routes>
+      </Routes>
       {/* </main>
       <Footer />
       <ScrollTop /> */}

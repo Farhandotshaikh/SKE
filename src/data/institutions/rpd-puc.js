@@ -8,8 +8,8 @@ export default {
     // Enabled pages (Main is always available)
     pages: [
         "about", "academics", "student-corner", "facilities",
-        "placements", "admissions", "iqac", "student-information", "organisational-structure",
-        "department", "academic-resources", "student-guidance"
+        "admissions", "student-information", "organisational-structure",
+        "department", "academic-resources", "student-guidance", "exam-prep"
     ],
 
     main: {
@@ -274,45 +274,7 @@ export default {
         ],
     },
     // Add inside each college's data file, next to main, about, structure, departments and studentCorner
-    placements: {
-        about: {
-            text: "Placeholder: how the placement cell works with students and employers.",
-            image: "",                              // empty falls back to a default image
-        },
-
-        // Stats strip: values are strings so you can write "00%", "00+", "000+"
-        stats: [
-            { value: "00%", label: "Placement Rate" },
-            { value: "00+", label: "Recruiters" },
-            { value: "000+", label: "Offers" },
-        ],
-
-        // Companies That Visit: add a logo path to show the logo; the name shows when logo is empty
-        companies: [
-            { name: "Company Logo", logo: "" },
-            { name: "Company Logo", logo: "" },
-            { name: "Company Logo", logo: "" },
-            { name: "Company Logo", logo: "" },
-            { name: "Company Logo", logo: "" },
-        ],
-
-        // Campus Recruitment: the 01, 02, 03... numbers are generated from the order
-        process: [
-            { title: "Register", text: "Sign up with the placement cell." },
-            { title: "Prepare", text: "Soft skills and aptitude training." },
-            { title: "Interview", text: "Attend campus recruitment drives." },
-            { title: "Offer", text: "Receive and accept offers." },
-        ],
-
-        // Career Preparation
-        preparation: [
-            { icon: "briefcase", title: "Internship Opportunities", text: "Placeholder: internship partners and process." },
-            { icon: "users", title: "Soft Skills", text: "Placeholder: communication and workplace skills." },
-            { icon: "target", title: "Aptitude", text: "Placeholder: aptitude training and tests." },
-        ],
-    },
-    placementsHero: { image: "", line1: "Career", line2: "Placements", text: "One line about placements." },
-    // Add inside each college's data file, next to main, about, structure, departments, studentCorner and placements
+    // Add inside each college's data file, next to main, about, structure, departments, studentCorner 
     admissions: {
         // "Why GSS College?": the heading uses the college name automatically
         why: [
@@ -356,29 +318,6 @@ export default {
     },
     admissionsHero: { image: "", line1: "Admissions", line2: "2026-27", text: "One line about admissions." },
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements and admissions
-    iqac: {
-        about: {
-            text: "Placeholder: the purpose of the IQAC and its role at the college.",
-        },
-
-        // IQAC Composition: same card layout as the other people sections
-        composition: [
-            { name: "Member Name", role: "Role", photo: "" },
-            { name: "Member Name", role: "Role", photo: "" },
-            { name: "Member Name", role: "Role", photo: "" },
-            { name: "Member Name", role: "Role", photo: "" },
-        ],
-
-        // Reports & Documents: an empty file hides that row's Download link
-        reports: [
-            { title: "AQAR report", type: "PDF", file: "s" },
-            { title: "NAAC self-study report", type: "PDF", file: "s" },
-            { title: "Meeting minutes", type: "PDF", file: "s" },
-            { title: "Quality initiatives", type: "PDF", file: "s" },
-            // ...more
-        ],
-    },
-    iqacHero: { image: "", line1: "Internal Quality", line2: "Assurance Cell", text: "One line about the IQAC." },
     facilitiesHero: { image: "", line1: "Campus", line2: "Facilities", text: "One line about the campus." },
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements, admissions and iqac
     facilities: {
@@ -592,4 +531,32 @@ export default {
         ],
     },
     guidanceHero: { image: "", line1: "Guidance", line2: "& Mentoring", text: "Support for every stage of college life, from academics to careers." },
+
+    // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements, admissions, iqac, facilities, studentInformation, guidance, academicResources and academics
+    examPrep: {
+        // Exams We Cover: 4 cards in a row on desktop
+        exams: [
+            { icon: "target", title: "CET", text: "Placeholder: coverage and batches." },
+            { icon: "flask", title: "NEET", text: "Placeholder: coverage and batches." },
+            { icon: "cpu", title: "JEE", text: "Placeholder: coverage and batches." },
+            { icon: "award", title: "NDA", text: "Placeholder: coverage and batches." },
+        ],
+
+        // Testing & Assessment: the indigo cards
+        assessment: [
+            { icon: "download", title: "Regular tests", text: "Placeholder: test schedule and format." },
+            { icon: "target", title: "Performance tracking", text: "Placeholder: how progress is reviewed." },
+            { icon: "users", title: "Mentoring", text: "Placeholder: one-to-one guidance." },
+        ],
+
+        // Resources: an empty file hides that row's Download link
+        resourcesNote: "Study material and past papers.",
+        resources: [
+            { title: "Study material — Subject", type: "PDF", file: "" },
+            { title: "Previous year paper", type: "PDF", file: "" },
+            { title: "Mock test paper", type: "PDF", file: "" },
+            // ...more
+        ],
+    },
+    examPrepHero: { image: "", line1: "Exam", line2: "Preparation", text: "Structured preparation for CET, NEET, JEE and NDA alongside PUC." },
 };

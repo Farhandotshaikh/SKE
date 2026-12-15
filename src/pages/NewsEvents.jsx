@@ -6,6 +6,8 @@ import ApplyCTA from '../components/ApplyCTA'
 import Reveal from '../components/Reveal'
 import { img } from '../data/site'
 import PageHero from '../components/PageHero'
+import { useEffect } from 'react'
+import { getPosts } from '../api/wordpress'
 
 /* ---------- Content (mirrors the design file, placeholders included) ---------- */
 
@@ -56,16 +58,69 @@ function Heading({ line1, line2 }) {
 
 /* ---------- Sections ---------- */
 
+
 function LatestNews() {
   const [filter, setFilter] = useState('all')
   const [visible, setVisible] = useState(PAGE_SIZE)
+  const [news, setNews] = useState([])
+  const [page, setPage] = useState(1)
+  const [totalPages, setTotalPages] = useState(1)
+  const [loading, setLoading] = useState(true)
+  const [loadingMore, setLoadingMore] = useState(false)
+  const [error, setError] = useState('')
 
-  const list = news.filter((n) => filter === 'all' || n.filter === filter)
+  useEffect(() => {
+    async function fetchNews() {
+      try {
+        setLoading(true)
+        setError('')
+
+        const result = await getPosts(1, PAGE_SIZE)
+
+        setNews(result.posts)
+        setTotalPages(result.totalPages)
+        setPage(1)
+      } catch (err) {
+        console.error('WordPress error:', err)
+        setError('Unable to load news. Please try again later.')
+      } finally {
+        setLoading(false)
+      }
+    }
+
+    fetchNews()
+  }, [])
+
+  const list = news.filter(
+    (n) =>
+      filter === 'all' ||
+      n.categories.some((category) => category.slug === filter)
+  )
+
   const shown = list.slice(0, visible)
 
-  const pick = (k) => {
-    setFilter(k)
+  const pick = (key) => {
+    setFilter(key)
     setVisible(PAGE_SIZE)
+  }
+
+  async function loadMore() {
+    try {
+      setLoadingMore(true)
+
+      const nextPage = page + 1
+      const result = await getPosts(nextPage, PAGE_SIZE)
+
+      setNews((previous) => [...previous, ...result.posts])
+      setPage(nextPage)
+      setTotalPages(result.totalPages)
+      setVisible((previous) => previous + PAGE_SIZE)
+    } catch (err) {
+      console.error('Load more error:', err)
+      setError('Unable to load more news.')
+    } finally {
+      setLoadingMore(false)
+    }
   }
 
   return (
@@ -76,72 +131,110 @@ function LatestNews() {
         </Reveal>
 
         <div className="mt-11 flex flex-wrap gap-[10px]">
-          {filters.map(([k, l]) => (
+          {filters.map(([key, label]) => (
             <button
-              key={k}
+              key={key}
               type="button"
-              onClick={() => pick(k)}
+              onClick={() => pick(key)}
               className={`pill h-[32px] border ${
-                filter === k ? 'border-primary bg-primary text-white' : 'border-[#d6d4d1] bg-white text-ink hover:border-primary'
+                filter === key
+                  ? 'border-primary bg-primary text-white'
+                  : 'border-[#d6d4d1] bg-white text-ink hover:border-primary'
               }`}
             >
-              {l}
+              {label}
             </button>
           ))}
         </div>
 
-        <div className="mt-[45px] grid gap-x-9 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
-          <AnimatePresence mode="popLayout">
-            {shown.map((n) => (
-              <motion.article
-                key={n.slug}
-                layout
-                initial={{ opacity: 0, y: 18 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, scale: 0.97 }}
-                transition={{ duration: 0.4 }}
-              >
-                <Link to={`/news-events/${n.slug}`} className="group block">
-                  <div className="overflow-hidden">
-                    <img
-                      src={n.image}
-                      alt=""
-                      loading="lazy"
-                      className="aspect-[403/260] w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                  </div>
-                  <div className="flex items-center justify-between border-b border-line py-[14px]">
-                    <span className="text-[8.5px] font-bold uppercase leading-[12px] tracking-[0.14em] text-primary">{n.tag}</span>
-                    <span className="font-display text-[11px] italic leading-[12px] text-muted">{n.date}</span>
-                  </div>
-                  <h3 className="mb-0 mt-[15px] text-[19px] font-normal leading-[29px] text-primary transition-colors group-hover:text-primary-dark">
-                    {n.title}
-                  </h3>
-                </Link>
-              </motion.article>
-            ))}
-          </AnimatePresence>
-        </div>
-
-        {list.length === 0 && (
-          <p className="mt-16 text-center text-[15px] text-text2">No news for this filter yet.</p>
+        {loading && (
+          <p className="mt-12 text-center text-[15px] text-text2">
+            Loading latest news...
+          </p>
         )}
 
-        {list.length > visible && (
-          <div className="mt-11 text-center">
-            <button
-              type="button"
-              onClick={() => setVisible((v) => v + PAGE_SIZE)}
-              className="h-[46px] w-[124px] border border-[#d6d4d1] bg-white text-[10px] font-bold uppercase tracking-[0.14em] text-primary transition-colors hover:border-primary hover:bg-primary hover:text-white"
-            >
-              Load more
-            </button>
-          </div>
+        {error && (
+          <p className="mt-12 text-center text-red-600">
+            {error}
+          </p>
+        )}
+
+        {!loading && !error && (
+          <>
+            <div className="mt-[45px] grid gap-x-9 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
+              <AnimatePresence mode="popLayout">
+                {shown.map((n) => (
+                  <motion.article
+                    key={n.slug}
+                    layout
+                    initial={{ opacity: 0, y: 18 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, scale: 0.97 }}
+                    transition={{ duration: 0.4 }}
+                  >
+                    <Link
+                      to={`/news-events/${n.slug}`}
+                      className="group block"
+                    >
+                      <div className="overflow-hidden">
+                        <img
+                          src={n.image || img.libraryBuilding}
+                          alt=""
+                          loading="lazy"
+                          className="aspect-[403/260] w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                        />
+                      </div>
+
+                      <div className="flex items-center justify-between border-b border-line py-[14px]">
+                        <span className="text-[8.5px] font-bold uppercase leading-[12px] tracking-[0.14em] text-primary">
+                          {n.categories[0]?.name || 'News'}
+                        </span>
+
+                        <span className="font-display text-[11px] italic leading-[12px] text-muted">
+                          {new Date(n.date).toLocaleDateString('en-IN', {
+                            day: '2-digit',
+                            month: 'short',
+                          })}
+                        </span>
+                      </div>
+
+                      <h3
+                        className="mb-0 mt-[15px] text-[19px] font-normal leading-[29px] text-primary transition-colors group-hover:text-primary-dark"
+                        dangerouslySetInnerHTML={{
+                          __html: n.title,
+                        }}
+                      />
+                    </Link>
+                  </motion.article>
+                ))}
+              </AnimatePresence>
+            </div>
+
+            {list.length === 0 && (
+              <p className="mt-16 text-center text-[15px] text-text2">
+                No news for this filter yet.
+              </p>
+            )}
+
+            {page < totalPages && (
+              <div className="mt-11 text-center">
+                <button
+                  type="button"
+                  onClick={loadMore}
+                  disabled={loadingMore}
+                  className="h-[46px] w-[124px] border border-[#d6d4d1] bg-white text-[10px] font-bold uppercase tracking-[0.14em] text-primary transition-colors hover:border-primary hover:bg-primary hover:text-white disabled:opacity-50"
+                >
+                  {loadingMore ? 'Loading...' : 'Load more'}
+                </button>
+              </div>
+            )}
+          </>
         )}
       </div>
     </section>
   )
 }
+
 
 function UpcomingEvents() {
   return (

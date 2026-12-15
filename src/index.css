@@ -112,3 +112,46 @@ select.ske-select {
 select.ske-select option {
   color: #0b0b0c;
 }
+
+
+.news-content p {
+  margin-bottom: 1.5rem;
+}
+
+.news-content h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #393185;
+  margin: 2rem 0 1rem;
+}
+
+.news-content h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #393185;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.news-content img {
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem 0;
+}
+
+.news-content ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.news-content ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.news-content a {
+  color: #393185;
+  text-decoration: underline;
+}
+

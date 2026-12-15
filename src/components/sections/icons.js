@@ -1,5 +1,5 @@
 // src/components/sections/icons.js
-import { Award, BookOpen, Briefcase, Compass, FileDown, FlaskConical, Mic,  Presentation, Trophy, Users, Target, Landmark, Handshake, Leaf, Flower, Microscope, Sprout  } from "lucide-react";
+import { Award, BookOpen, Briefcase, Compass, FileDown, FlaskConical, Mic,  Presentation, Trophy, Users, Target, Landmark, Handshake, Leaf, Flower, Microscope, Sprout, Cpu  } from "lucide-react";
 
 // Data files store icon names as strings; add more here as needed
 export const ICONS = {
@@ -20,4 +20,5 @@ export const ICONS = {
   flower: Flower,
   microscope: Microscope,
   sprout: Sprout,
+  cpu: Cpu,
 };
