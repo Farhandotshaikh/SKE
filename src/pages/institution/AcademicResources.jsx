@@ -1,5 +1,7 @@
+
 // src/pages/institution/AcademicResources.jsx
-import { useState } from 'react'
+
+import { useEffect, useState } from 'react'
 import { useOutletContext } from 'react-router-dom'
 import { ArrowRight, FileDown } from 'lucide-react'
 import Crumbs from '../../components/institution/Crumbs'
@@ -8,6 +10,7 @@ import Reveal from '../../components/Reveal'
 import PageHero from '../../components/PageHero'
 import EventList from '../../components/sections/EventList'
 import { img } from '../../data/site'
+import { getAcademicResources } from '../../api/wordpress'
 
 /* ---------- Shared pieces ---------- */
 
@@ -29,7 +32,9 @@ function FileRow({ item, delay = 0 }) {
           <FileDown size={17} strokeWidth={1.7} />
         </span>
         <div>
-          <h3 className="text-[16px] font-medium leading-tight text-[#0b0b1e]">{item.title}</h3>
+          <h3 className="text-[16px] font-medium leading-tight text-[#0b0b1e]">
+            {item.title}
+          </h3>
           <div className="mt-1 text-[9px] font-medium uppercase tracking-[0.12em] text-muted">
             {item.type || 'PDF'}
           </div>
@@ -56,23 +61,33 @@ function FileRow({ item, delay = 0 }) {
 
 function Syllabus({ syllabus, semesters, note }) {
   const [active, setActive] = useState('All')
+
   if (!syllabus?.length) return null
 
   const chips = ['All', ...(semesters ?? [])]
-  const shown = active === 'All' ? syllabus : syllabus.filter((s) => s.semester === active)
+
+  const shown =
+    active === 'All'
+      ? syllabus
+      : syllabus.filter((s) => s.semester === active)
 
   return (
     <section id="syllabus" className="scroll-mt-[108px] bg-white py-16 lg:py-24">
       <div className="wrap">
         <Reveal>
           <Heading line1="Syllabus." />
-          {note && <p className="mb-0 mt-4 text-[13.5px] text-text2">{note}</p>}
+          {note && (
+            <p className="mb-0 mt-4 text-[13.5px] text-text2">
+              {note}
+            </p>
+          )}
         </Reveal>
 
         {chips.length > 1 && (
           <div className="mt-9 flex flex-wrap gap-3">
             {chips.map((c) => {
               const on = c === active
+
               return (
                 <button
                   key={c}
@@ -93,14 +108,19 @@ function Syllabus({ syllabus, semesters, note }) {
         )}
 
         {shown.length ? (
-          // key remounts the list on every filter change so the reveal animations replay
           <div key={active} className="mt-10">
             {shown.map((s, i) => (
-              <FileRow key={`${s.title}-${i}`} item={s} delay={i * 0.05} />
+              <FileRow
+                key={`${s.title}-${i}`}
+                item={s}
+                delay={i * 0.05}
+              />
             ))}
           </div>
         ) : (
-          <p className="mt-10 text-[14px] text-text2">Nothing here yet.</p>
+          <p className="mt-10 text-[14px] text-text2">
+            Nothing here yet.
+          </p>
         )}
       </div>
     </section>
@@ -109,12 +129,19 @@ function Syllabus({ syllabus, semesters, note }) {
 
 function Timetable({ timetable }) {
   if (!timetable?.rows?.length) return null
+
   const { columns = [], rows } = timetable
+
   return (
     <section id="timetable" className="scroll-mt-[108px] bg-surface py-16 lg:py-24">
       <div className="wrap">
         <Reveal>
           <Heading line1="Time" line2="Tables." />
+          {timetable.title && (
+            <p className="mt-4 text-[13.5px] text-text2">
+              {timetable.title}
+            </p>
+          )}
         </Reveal>
 
         <Reveal delay={0.08} className="mt-10 overflow-x-auto">
@@ -124,6 +151,7 @@ function Timetable({ timetable }) {
                 <th className="px-5 py-[15px] text-[10px] font-bold uppercase tracking-[0.12em] text-white">
                   Day
                 </th>
+
                 {columns.map((c) => (
                   <th
                     key={c}
@@ -134,12 +162,19 @@ function Timetable({ timetable }) {
                 ))}
               </tr>
             </thead>
+
             <tbody>
               {rows.map((r) => (
                 <tr key={r.day} className="border-b border-line bg-white">
-                  <td className="px-5 py-[17px] text-[14px] text-[#0b0b1e]">{r.day}</td>
+                  <td className="px-5 py-[17px] text-[14px] text-[#0b0b1e]">
+                    {r.day}
+                  </td>
+
                   {r.slots.map((s, i) => (
-                    <td key={i} className="px-5 py-[17px] text-[14px] text-[#0b0b1e]">
+                    <td
+                      key={i}
+                      className="px-5 py-[17px] text-[14px] text-[#0b0b1e]"
+                    >
                       {s}
                     </td>
                   ))}
@@ -155,13 +190,18 @@ function Timetable({ timetable }) {
 
 function AcademicCalendar({ calendar, file }) {
   if (!calendar?.length) return null
-  // EventList shows a small grey label under each title; here it carries the category
-  const events = calendar.map((c) => ({ ...c, venue: c.category }))
+
+  const events = calendar.map((c) => ({
+    ...c,
+    venue: c.category,
+  }))
+
   return (
     <section id="calendar" className="scroll-mt-[108px] bg-white py-16 lg:py-24">
       <div className="wrap">
         <Reveal className="flex flex-wrap items-end justify-between gap-4">
           <Heading line1="Academic" line2="Calendar." />
+
           {file && (
             <a
               href={file}
@@ -186,6 +226,7 @@ function AcademicCalendar({ calendar, file }) {
 
 function QuestionPapers({ papers }) {
   if (!papers?.length) return null
+
   return (
     <section id="question-papers" className="scroll-mt-[108px] bg-surface py-16 lg:py-24">
       <div className="wrap">
@@ -195,7 +236,11 @@ function QuestionPapers({ papers }) {
 
         <div className="mt-11">
           {papers.map((p, i) => (
-            <FileRow key={`${p.title}-${i}`} item={p} delay={i * 0.06} />
+            <FileRow
+              key={`${p.title}-${i}`}
+              item={p}
+              delay={i * 0.06}
+            />
           ))}
         </div>
       </div>
@@ -207,12 +252,65 @@ function QuestionPapers({ papers }) {
 
 export default function AcademicResources() {
   const inst = useOutletContext()
-  const ar = inst.academicResources
 
-  // Safety net if a data file has no `academicResources` block yet
-  if (!ar) return null
+  const [remoteAr, setRemoteAr] = useState(null)
+  const [loading, setLoading] = useState(true)
+  const [error, setError] = useState('')
+
+  // Fetch resources for the current institution
+  useEffect(() => {
+    let isActive = true
+
+    async function loadResources() {
+      try {
+        setLoading(true)
+        setError('')
+
+        const data = await getAcademicResources(inst.slug)
+
+        if (isActive) {
+          setRemoteAr(data)
+        }
+      } catch (err) {
+        console.error('Academic resources error:', err)
+
+        if (isActive) {
+          setError(err.message || 'Failed to load academic resources.')
+        }
+      } finally {
+        if (isActive) {
+          setLoading(false)
+        }
+      }
+    }
+
+    loadResources()
+
+    return () => {
+      isActive = false
+    }
+  }, [inst.slug])
 
   const hero = inst.academicResourcesHero
+
+  // WordPress supplies the actual resources.
+  // Existing institution config supplies UI preferences.
+  const ar = remoteAr
+    ? {
+        ...remoteAr,
+        semesters:
+          inst.academicResources?.semesters?.length
+            ? inst.academicResources.semesters
+            : remoteAr.semesters,
+        syllabusNote:
+          inst.academicResources?.syllabusNote ||
+          remoteAr.syllabusNote,
+        calendarFile:
+          remoteAr.calendarFile ||
+          inst.academicResources?.calendarFile ||
+          '',
+      }
+    : null
 
   return (
     <>
@@ -232,10 +330,45 @@ export default function AcademicResources() {
 
       <Crumbs inst={inst} current="Academic Resources" />
 
-      <Syllabus syllabus={ar.syllabus} semesters={ar.semesters} note={ar.syllabusNote} />
-      <Timetable timetable={ar.timetable} />
-      <AcademicCalendar calendar={ar.calendar} file={ar.calendarFile} />
-      <QuestionPapers papers={ar.questionPapers} />
+      {loading && (
+        <div className="wrap py-16 text-center text-[14px] text-text2">
+          Loading academic resources...
+        </div>
+      )}
+
+      {!loading && error && (
+        <div className="wrap py-16 text-center text-[14px] text-red-600">
+          Unable to load academic resources. Please try again later.
+        </div>
+      )}
+
+      {!loading && !error && ar && (
+        <>
+          <Syllabus
+            syllabus={ar.syllabus}
+            semesters={ar.semesters}
+            note={ar.syllabusNote}
+          />
+
+          <Timetable timetable={ar.timetable} />
+
+          <AcademicCalendar
+            calendar={ar.calendar}
+            file={ar.calendarFile}
+          />
+
+          <QuestionPapers papers={ar.questionPapers} />
+
+          {!ar.syllabus?.length &&
+            !ar.timetable?.rows?.length &&
+            !ar.calendar?.length &&
+            !ar.questionPapers?.length && (
+              <div className="wrap py-16 text-center text-[14px] text-text2">
+                No academic resources have been published yet.
+              </div>
+            )}
+        </>
+      )}
 
       <ApplyCTA />
     </>
