@@ -26,14 +26,15 @@ export default {
             { icon: "award", title: "Admissions", text: "Eligibility, process and fees.", page: "admissions" },
         ],
         message: {
-            role: "Principal",
-            name: "Principal Name",
+            quote: "We welcome every student to a holistic and exciting journey towards realising their potential",
+            text: "Rani Parvati Devi PU College offers Arts and Commerce under the two-year PU course of the Department of Pre-University Education, Karnataka. Teaching is in English, with a Kannada-medium division in Arts, and Computer Science has been offered in Commerce since 2015–16. Our qualified faculty and consistent PU Board results reflect our commitment to academic excellence. Prizes, scholarships and fee concessions support deserving students on their journey.",
+            name: "Smt. S. S. Bijapure",
+            role: "PRINCIPAL, RPD PU COLLEGE",
             photo: "",
-            text: "A short message from the principal goes here.",
         },
         programmes: [
-            { icon: "flask", title: "Bachelor of Science (B.Sc.)", text: "Science degree with laboratory-based learning.", page: "academics" },
-            { icon: "award", title: "Certificate Courses", text: "Short courses alongside degree studies.", page: "academics" },
+            { icon: "award", title: "PUC Arts", text: "Humanities and Social Sciences", page: "academics" },
+            { icon: "award", title: "PUC Commerce", text: "Commerce studies, with Computer Science as an option", page: "academics" },
             { icon: "compass", title: "Departments", text: "Explore faculty, facilities and activities.", page: "department" },
         ],
         events: [
@@ -51,39 +52,39 @@ export default {
     about: {
         hero: {
             image: "",                       // empty falls back to the default arcade image
-            line1: "A Legacy",
-            line2: "Since 1966",
-            text: "One line about the college goes here.",
+            line1: "About",
+            line2: "RPD PUC",
+            text: "A pre-university college of the South Konkan Education Society.",
         },
         intro: [
-            "First paragraph about the college.",
-            "Second paragraph about the college.",
+            "Rani Parvati Devi College of Arts & Commerce is one of the institutions of the South Konkan Education Society (SKE Society), which runs a full range of educational institutions in Belagavi. The Society was formed in 1944 at Sawantwadi by a group of people from the Konkan region who believed education was the key to developing both individuals and society. Its first institution, Rani Parvati Devi College, was founded in 1945 and named after its first patron, the late Rajmata of Sawantwadi. In 1948 the college moved to Belagavi, into the summer palace of Raja Patwardhan of Jamakhandi in the quiet suburb of Tilakwadi.",
+            "In 1966, on Karnatak University's recommendation, the college was divided into Rani Parvati Devi College of Arts and Govindram Seksaria Science College. A Commerce wing followed in 1995, and the college took its present name. Today, the PU college offers Arts and Commerce in English medium, with a Kannada-medium division in Arts. Dedicated faculty, spacious classrooms, a rich library and a 30-acre green campus make it a place where students grow in every way",
         ],
         introImage: "",                    // empty falls back to the gazebo image
         milestones: [
-            { year: "1966", title: "GSS Science College", text: "Bifurcated from RPD College." },
-            { year: "1966", title: "GSS Science College", text: "Bifurcated from RPD College." },
-            { year: "1966", title: "GSS Science College", text: "Bifurcated from RPD College." },
-            { year: "1966", title: "GSS Science College", text: "Bifurcated from RPD College." },
-            { year: "1966", title: "GSS Science College", text: "Bifurcated from RPD College." },
+            { year: "1944", title: "SKE Society Founded", text: "Formed at Sawantwadi by educators from the Konkan region" },
+            { year: "1945", title: "RPD College Established", text: "The Society's first institution, offering Arts and Science." },
+            { year: "1948", title: "Move to Belagavi", text: "Housed in the Patwardhan summer palace, Tilakwadi" },
+            { year: "1966", title: "Arts College Formed", text: "Split from the Science college on Karnatak University's advice" },
+            { year: "1995", title: "Commerce Wing", text: "Added Commerce and took its present name" },
             // ...more
         ],
         vision: "Placeholder: the college's vision statement.",
         mission: "Placeholder: the college's mission statement.",
         message: {
-            quote: "Placeholder: a short statement from the Principal.",
-            text: "Placeholder: the Principal's message.",
-            name: "Principal Name",
-            role: "Principal, GSS College",
+            quote: "We welcome every student to a holistic and exciting journey towards realising their potential",
+            text: "Rani Parvati Devi PU College offers Arts and Commerce under the two-year PU course of the Department of Pre-University Education, Karnataka. Teaching is in English, with a Kannada-medium division in Arts, and Computer Science has been offered in Commerce since 2015–16. Our qualified faculty and consistent PU Board results reflect our commitment to academic excellence. Prizes, scholarships and fee concessions support deserving students on their journey.",
+            name: "Smt. S. S. Bijapure",
+            role: "PRINCIPAL, RPD PU COLLEGE",
             photo: "",
         },
     },
     structure: {
         hero: {
             image: "",                       // empty falls back to the default arcade image
-            line1: "A Legacy",
-            line2: "Since 1966",
-            text: "One line about the college goes here.",
+            line1: "Organisational",
+            line2: "Structure",
+            text: "How College is Led, Managed and Governed.",
         },
         message: {
             quote: "Placeholder: a short statement from the Principal.",
@@ -247,8 +248,8 @@ export default {
             ],
         },
     ],
-    departmentsHero: { image: "", line1: "Our", line2: "Departments", text: "One line about the departments." },
-    studentCornerHero: { image: "", line1: "Student", line2: "Corner", text: "One line about student life." },
+    departmentsHero: { image: "", line1: "Our", line2: "Departments", text: "Choose a department to see its faculty, facilities, activities and achievements." },
+    studentCornerHero: { image: "", line1: "Student", line2: "Corner", text: "Activities, news and events from across campus life at RPD PUC." },
     // Add inside each college's data file, next to main, about, structure and departments
     studentCorner: {
         explore: [
@@ -275,50 +276,112 @@ export default {
     },
     // Add inside each college's data file, next to main, about, structure, departments and studentCorner
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner 
+
     admissions: {
-        // "Why GSS College?": the heading uses the college name automatically
         why: [
-            { icon: "landmark", title: "A Heritage Campus", text: "Part of the SKE Society since 1966." },
-            { icon: "flask", title: "Practical Learning", text: "Laboratory-based science education." },
-            { icon: "users", title: "Dedicated Faculty", text: "Placeholder: faculty mentoring and support." },
+            {
+                icon: "landmark",
+                title: "A Heritage Campus",
+                text: "A 30-acre green campus in Belagavi, since 1945.",
+            },
+            {
+                icon: "languages",
+                title: "Choice of Medium",
+                text: "Arts in English or Kannada medium.",
+            },
+            {
+                icon: "users",
+                title: "Dedicated Faculty",
+                text: "Qualified teachers who guide every student.",
+            },
         ],
 
-        // Eligibility table
-        eligibilityNote: "Placeholder criteria, to be confirmed by the college.",
+        eligibilityNote: "Admission to I PUC is open to students who have passed SSLC (Class 10) or an equivalent examination.",
+
         eligibility: [
-            { programme: "B.Sc.", qualification: "SSLC", criteria: "To be confirmed", intake: "00" },
-            { programme: "Certificate Courses", qualification: "To be confirmed", criteria: "To be confirmed", intake: "00" },
+            {
+                programme: "Arts",
+                qualification: "SSLC / Class 10 pass from the Karnataka board or an equivalent recognised board",
+                criteria: "Merit in qualifying exam",
+                intake: "00",
+            },
+            {
+                programme: "Commerce",
+                qualification: "SSLC / Class 10 pass from the Karnataka board or an equivalent recognised board",
+                criteria: "Merit in qualifying exam",
+                intake: "00",
+            },
         ],
 
-        // Admission Process: the 01, 02, 03... numbers are generated from the order
         process: [
-            { title: "Apply", text: "Fill in the application form." },
-            { title: "Submit documents", text: "Hand in the required documents." },
-            { title: "Verification", text: "The college reviews your application." },
-            { title: "Pay fees", text: "Confirm your place." },
+            {
+                title: "Apply",
+                text: "Fill in the application form and choose your stream.",
+            },
+            {
+                title: "Submit Documents",
+                text: "Bring originals and copies for review.",
+            },
+            {
+                title: "Verification",
+                text: "The college checks your documents and eligibility.",
+            },
+            {
+                title: "Pay Fees",
+                text: "Pay the fees to confirm your seat.",
+            },
         ],
 
-        // Documents Required
         documents: [
-            { title: "Marks cards", text: "Placeholder: originals and copies." },
-            { title: "Transfer certificate", text: "Placeholder: from previous institution." },
-            { title: "Identity proof", text: "Placeholder: accepted documents." },
-            { title: "Photographs", text: "Placeholder: number and size." },
-            { title: "Caste certificate", text: "Placeholder: where applicable." },
-            { title: "Migration certificate", text: "Placeholder: where applicable." },
+            {
+                title: "SSLC Marks Card",
+                text: "Original and attested copies.",
+            },
+            {
+                title: "Transfer Certificate",
+                text: "From the school last attended.",
+            },
+            {
+                title: "Identity Proof",
+                text: "Aadhaar or another valid ID.",
+            },
+            {
+                title: "Photographs",
+                text: "Recent passport-size photos.",
+            },
+            {
+                title: "Caste & Income Certificate",
+                text: "Required for reserved categories and scholarships.",
+            },
+            {
+                title: "Migration / Eligibility Certificate",
+                text: "For students from CBSE, ICSE or other boards.",
+            },
         ],
 
-        // Fees Information
-        feesNote: "Amounts below are placeholders.",
-        feeFile: "",                                  // PDF path; an empty value hides "Download fee structure"
+        feesNote: "Fees for the 2026–27 academic year. Amounts are yet to be announced.",
+
+        feeFile: "",
+
         fees: [
-            { programme: "B.Sc.", tuition: "₹ 00,000", other: "₹ 0,000", total: "₹ 00,000" },
-            { programme: "Certificate Courses", tuition: "₹ 0,000", other: "₹ 000", total: "₹ 0,000" },
+            {
+                programme: "Arts",
+                tuition: "To be announced",
+                other: "To be announced",
+                total: "To be announced",
+            },
+            {
+                programme: "Commerce",
+                tuition: "To be announced",
+                other: "To be announced",
+                total: "To be announced",
+            },
         ],
     },
-    admissionsHero: { image: "", line1: "Admissions", line2: "2026-27", text: "One line about admissions." },
+
+    admissionsHero: { image: "", line1: "Admissions", line2: "2026-27", text: "Everything you need to apply to RPD PUC." },
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements and admissions
-    facilitiesHero: { image: "", line1: "Campus", line2: "Facilities", text: "One line about the campus." },
+    facilitiesHero: { image: "", line1: "Campus", line2: "Facilities", text: "Select a facility to read more about it." },
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements, admissions and iqac
     facilities: {
         // Filter chips: "All" is added automatically, so list only the categories
@@ -335,7 +398,7 @@ export default {
             // ...more
         ],
     },
-    studentInformationHero: { image: "", line1: "Student", line2: "Information", text: "One line about student resources." },
+    studentInformationHero: { image: "", line1: "Student", line2: "Information", text: "Official documents and notices, all in one place." },
     studentInformation: {
         categories: ["RTI Information", "Forms", "Circulars", "Reports", "Prospectus"],
 
@@ -354,7 +417,7 @@ export default {
             buttonLabel: "View Results",
         },
     },
-    academicResourcesHero: { image: "", line1: "Academic", line2: "Resources", text: "One line about academic resources." },
+    academicResourcesHero: { image: "", line1: "Academic", line2: "Resources", text: "Syllabus, time tables, the academic calendar and model question papers in one place." },
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements, admissions, iqac, facilities, studentInformation and guidance
     academicResources: {
         // Syllabus: chips filter by semester, and "All" is added automatically
@@ -401,9 +464,9 @@ export default {
                 icon: "flask",
                 category: "Pre-University",
                 title: "PUC Arts",
-                text: "Science degree with laboratory-based learning.",
+                text: "RPD PUC",
                 image: "",
-                description: "Arts stream with history, economics and languages. Placeholder — a fuller description of the programme, its structure and outcomes.",
+                description: "Humanities and Social Sciences, in English or Kannada medium.",
                 details: [
                     { label: "Duration", value: "To be confirmed" },
                     { label: "Eligibility", value: "SSLC" },
@@ -415,10 +478,10 @@ export default {
             {
                 icon: "compass",
                 category: "Pre-University",
-                title: "Programme name",
-                text: "Placeholder: programme to be confirmed.",
+                title: "PUC Commerce",
+                text: "RPD PUC",
                 image: "",
-                description: "Placeholder: a fuller description of the programme, its structure and outcomes.",
+                description: "A strong base in accounting, business and economics",
                 details: [
                     { label: "Duration", value: "To be confirmed" },
                     { label: "Eligibility", value: "To be confirmed" },
@@ -430,10 +493,10 @@ export default {
             {
                 icon: "award",
                 category: "Certificate",
-                title: "Certificate Courses",
-                text: "Short courses alongside degree studies.",
+                title: "Our Departments",
+                text: "RPD PUC",
                 image: "",
-                description: "Short courses alongside degree studies. Placeholder: a fuller description of the courses.",
+                description: "Meet our faculty across Arts, Commerce and Languages",
                 details: [
                     { label: "Duration", value: "To be confirmed" },
                     { label: "Eligibility", value: "To be confirmed" },
@@ -444,92 +507,149 @@ export default {
             },
         ],
 
-        combinationsNote: "Subject combinations below are samples, to be replaced by the college.",
+
+        combinationsNote: "Choose a combination based on the path you want to follow after PUC. All students also study English and one second language.",
         combinations: [
             {
-                name: "Combination 1",
+                name: "Arts",
                 programme: "Pre-University",
-                subjects: ["Subject", "Subject", "Subject"],
-                duration: "0 years",
-                description: "Placeholder: what this combination focuses on and who it suits.",
-                details: [
-                    { label: "Duration", value: "To be confirmed" },
-                    { label: "Eligibility", value: "SSLC" },
-                    { label: "Further study & careers", value: "To be confirmed" },
+                subjects: [
+                    "History",
+                    "Economics",
+                    "Political Science",
+                    "Sociology",
                 ],
-                syllabusFile: "s",
+                duration: "2 years",
+                description: "Explore society, history, economics and political systems through a humanities-focused curriculum.",
+                details: [
+                    { label: "Duration", value: "2 years" },
+                    { label: "Eligibility", value: "SSLC" },
+                    { label: "Further study & careers", value: "To be confirmed by the college." },
+                ],
+                syllabusFile: null,
             },
             {
-                name: "Combination 2",
+                name: "Commerce – Statistics",
                 programme: "Pre-University",
-                subjects: ["Subject", "Subject", "Subject"],
-                duration: "0 years",
-                description: "Placeholder: what this combination focuses on and who it suits.",
-                details: [
-                    { label: "Duration", value: "To be confirmed" },
-                    { label: "Eligibility", value: "SSLC" },
-                    { label: "Further study & careers", value: "To be confirmed" },
+                subjects: [
+                    "Economics",
+                    "Business Studies",
+                    "Accountancy",
+                    "Statistics",
                 ],
-                syllabusFile: "s",
+                duration: "2 years",
+                description: "Build a foundation in business, finance, accounting and statistical concepts.",
+                details: [
+                    { label: "Duration", value: "2 years" },
+                    { label: "Eligibility", value: "SSLC" },
+                    { label: "Further study & careers", value: "To be confirmed by the college." },
+                ],
+                syllabusFile: null,
             },
             {
-                name: "Combination 3",
+                name: "Commerce – Computer Science",
                 programme: "Pre-University",
-                subjects: ["Subject", "Subject", "Subject"],
-                duration: "0 years",
-                description: "Placeholder: what this combination focuses on and who it suits.",
-                details: [
-                    { label: "Duration", value: "To be confirmed" },
-                    { label: "Eligibility", value: "SSLC" },
-                    { label: "Further study & careers", value: "To be confirmed" },
+                subjects: [
+                    "Economics",
+                    "Business Studies",
+                    "Accountancy",
+                    "Computer Science",
                 ],
-                syllabusFile: "s",
-            },
-            {
-                name: "Combination 4",
-                programme: "Pre-University",
-                subjects: ["Subject", "Subject", "Subject"],
-                duration: "0 years",
-                description: "Placeholder: what this combination focuses on and who it suits.",
+                duration: "2 years",
+                description: "Combine commerce fundamentals with practical computing and computer science skills.",
                 details: [
-                    { label: "Duration", value: "To be confirmed" },
+                    { label: "Duration", value: "2 years" },
                     { label: "Eligibility", value: "SSLC" },
-                    { label: "Further study & careers", value: "To be confirmed" },
+                    { label: "Further study & careers", value: "To be confirmed by the college." },
                 ],
-                syllabusFile: "s",
+                syllabusFile: null,
             },
         ],
 
         certificates: [
-            { icon: "award", title: "Course name", text: "Placeholder: duration and eligibility." },
-            { icon: "award", title: "Course name", text: "Placeholder: duration and eligibility." },
-            { icon: "award", title: "Course name", text: "Placeholder: duration and eligibility." },
+            {
+                icon: "languages",
+                title: "Kannada Medium Division",
+                text: "Arts taught fully in Kannada for Kannada-medium students.",
+            },
+            {
+                icon: "award",
+                title: "Scholarships & Prizes",
+                text: "Prizes, free-ships and fee concessions for eligible students.",
+            },
+            {
+                icon: "computer",
+                title: "Computer Science in Commerce",
+                text: "Practical computing skills, offered since 2015–16.",
+            },
         ],
 
         explore: [
-            { icon: "users", title: "Departments", text: "Faculty, facilities, activities and achievements.", page: "department" },
-            { icon: "book", title: "Academic Resources", text: "Syllabus, time tables, calendar and MQPs.", page: "academic-resources" },
+            {
+                icon: "users",
+                title: "Departments",
+                text: "Faculty, facilities, activities and achievements.",
+                page: "department",
+            },
+            {
+                icon: "book",
+                title: "Academic Resources",
+                text: "Syllabus, timetables, academic calendar and model question papers.",
+                page: "academic-resources",
+            },
         ],
+
     },
     academicsHero: { image: "", line1: "Academics", line2: "at RPD", text: "Programmes offered, course combinations and certificate courses." },
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements, admissions, iqac, facilities and studentInformation
+
     guidance: {
-        // How We Support You: 5 cards, 3 across (the last row has 2, as in the design)
+        // How We Support You
         support: [
-            { icon: "book", title: "Academic Mentoring", text: "Placeholder: how mentors support students." },
-            { icon: "users", title: "Counselling", text: "Placeholder: how counselling works." },
-            { icon: "briefcase", title: "Career Guidance", text: "Placeholder: career sessions and support." },
-            { icon: "target", title: "Entrance Examination Guidance", text: "Placeholder: preparation for entrance exams." },
-            { icon: "award", title: "Student Welfare", text: "Placeholder: welfare initiatives." },
+            {
+                icon: "book",
+                title: "Academic Mentoring",
+                text: "Personal guidance from faculty at every stage.",
+            },
+            {
+                icon: "users",
+                title: "Counselling",
+                text: "Support for academic and personal concerns.",
+            },
+            {
+                icon: "briefcase",
+                title: "Career Guidance",
+                text: "Sessions with counsellors to plan your next step.",
+            },
+            {
+                icon: "target",
+                title: "Entrance Examination Guidance",
+                text: "Preparation support for CA, CS and other exams.",
+            },
+            {
+                icon: "award",
+                title: "Student Welfare",
+                text: "Scholarships, safety committees and wellness facilities.",
+            },
         ],
 
-        // Getting Support: the 01, 02, 03 numbers are generated from the order
+        // Getting Support
         process: [
-            { title: "Reach out", text: "Speak to your mentor or the guidance cell." },
-            { title: "Meet", text: "Book a time that suits you." },
-            { title: "Follow up", text: "Your mentor checks in on your progress." },
+            {
+                title: "Reach out",
+                text: "Tell your mentor or the guidance cell what you need.",
+            },
+            {
+                title: "Meet",
+                text: "Pick a time that works around your classes.",
+            },
+            {
+                title: "Follow up",
+                text: "Check in on progress and adjust your plan together.",
+            },
         ],
     },
+
     guidanceHero: { image: "", line1: "Guidance", line2: "& Mentoring", text: "Support for every stage of college life, from academics to careers." },
 
     // Add inside each college's data file, next to main, about, structure, departments, studentCorner, placements, admissions, iqac, facilities, studentInformation, guidance, academicResources and academics
